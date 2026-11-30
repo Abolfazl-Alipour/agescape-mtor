@@ -24,14 +24,13 @@ gene itself and not through all developmental genes.
    tracks division, not mTOR, and is reported separately.
 2. Supporting: HALLMARK_PI3K_AKT_MTOR_SIGNALING (105 genes); HALLMARK_GLYCOLYSIS,
    HALLMARK_OXIDATIVE_PHOSPHORYLATION, HALLMARK_FATTY_ACID_METABOLISM.
-3. Mouse orthologs via the same mapping the paper uses for P1m (1,724 human-mapped).
+3. Mouse orthologs via the DIOPT v9.1 mapping committed here (results/mtor-geneset-mtorc1-mouse.csv; 184 of 200 Hallmark genes map to mouse one to one). The worm mapping is in results/mtor-geneset-mtorc1-worm.csv (187 of 200 map) and the fly mapping in results/mtor-geneset-mtorc1-fly.csv (153 of 200 map). The full preparation log is results/mtor-geneset-preparation-summary.json.
 
 ## Score
 Per donor per cell type: mean log-normalized expression of the set (same
 signature-score method as the transport test). Donor is the unit. OLS on age
 plus age-group contrasts (young vs mature, mature vs old, young vs old).
-BH correction within the family. Eligibility follows the paper: 6 donors
-minimum for a slope. Units below that are exploratory with donor N stated.
+BH correction within the family. Eligibility: 6 donors minimum for a slope. Units below that are exploratory with donor N stated.
 
 ## Age bins
 1. Mouse TMS: young 3m, mature 18m, old 30m.
@@ -45,10 +44,10 @@ minimum for a slope. Units below that are exploratory with donor N stated.
   human brain baseline DOES exist in PsychAD; the paper's mature-only
   rule excluded it, but the transport analysis used the full range.
 5. Human brain HBCC/MSSM/SEA-AD: HBCC HAS a young group, 24 donors ages
-  20-29 (88 donors total, 64 mature 30+; verified 2026-11-29 from
-  results/reviewer-phase2-human-age-distributions.csv and the composition
-  CSV). MSSM has a thin young group, 4 donors ages 20-30 (213 total, 209
-  mature). SEA-AD has ~1 donor under 30 (age 29). CORRECTION 2026-11-29:
+  20-29 (88 donors total, 64 mature 30+; verified 2026-11-29 from the Census
+  donor tables, see results/mtor-inventory.md section 9). MSSM has a thin
+  young group, 4 donors ages 20-30 (213 total, 209 mature). SEA-AD has ~1
+  donor under 30 (age 29). CORRECTION 2026-11-29:
   the young human brain baseline exists in the PUBLIC cohorts too, not only
   in controlled PsychAD. CORRECTION 2026-11-30: HBCC and MSSM are
   secondary arms, not primary, because they share donors with PsychAD
@@ -110,7 +109,7 @@ function not switched off, not necessarily increasing).
 
 ## Execution
 Run complete Nov 29, 2026. Report reports/followup-mtor-trajectory.md.
-Test suite: 13 mTOR tests, run with python -m pytest
+Test suite: 14 mTOR tests, run with python -m pytest
 tests/test_mtor_trajectory.py. This repo is standalone: the stats, the
 verdicts, and the headline checks reproduce from the committed tables
 alone, with no input from the uniformity paper. The raw single-cell

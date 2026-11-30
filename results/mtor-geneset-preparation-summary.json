@@ -719,7 +719,7 @@
  "mtor_gene_in_mtorc1_set": false,
  "coverage": {
   "human_yazar": {
-   "matrix": "/home/reza/projects/agescape-revision-data/tmp_organs/hcata/yazar_1e44db10.h5ad",
+   "matrix": "tmp_organs/hcata/yazar_1e44db10.h5ad",
    "n_genes_in_matrix": 35518,
    "mtorc1_detected": 200,
    "mtorc1_missing": [],
@@ -727,7 +727,7 @@
    "cellcycle_detected": 18
   },
   "human_gao": {
-   "matrix": "/home/reza/projects/agescape-revision-data/tmp_organs/organ17_gao_heart/GSE290367_integrated_RNA_adata.h5ad",
+   "matrix": "tmp_organs/organ17_gao_heart/GSE290367_integrated_RNA_adata.h5ad",
    "n_genes_in_matrix": 16115,
    "mtorc1_detected": 190,
    "mtorc1_missing": [

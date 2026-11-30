@@ -47,7 +47,7 @@ Date 2026-11-30. Status: PARKED. The repository is finished. This document is th
 ## 5. Decisions still open
 
 1. Paper 2 working title. The draft in section 2 is a starting point only.
-2. Phospho route. Options are public re-analysis, a proteomics collaboration, a new experiment, or ship paper 2 on RNA alone with the proxy stated plainly. Status Nov 30: undecided, documented for now. Shortlist at goals/agescape-manuscript-submission/files/phospho-validation-shortlist-2026-11-30.md.
+2. Phospho route. Options are public re-analysis, a proteomics collaboration, a new experiment, or ship paper 2 on RNA alone with the proxy stated plainly. Status Nov 30: undecided, documented for now. Shortlist at docs/phospho-validation-shortlist-2026-11-30.md (vendored into this repo).
 3. Venue for paper 2. BioRxiv first is the default, same as paper 1. The journal is open.
 4. Merge the mTOR branch to master now, or keep it on its branch until paper 2 is built.
 5. Paper 1 must ship first or at the same time as paper 2, or the cross-citations break. Paper 1 ships as-is after cuts (Appendix D, two Methods subsections, Figure D1 move out; hierarchy and Bayesian lines re-point to paper 2).
@@ -59,7 +59,7 @@ Date 2026-11-30. Status: PARKED. The repository is finished. This document is th
 2. A powered mouse arm. TMS has 1 to 4 donors per bin. Sex is confounded with age. The 30-month bin is all male. Cardiomyocyte is untestable. To settle mouse, paper 2 needs a cohort with 6 or more donors per bin and balanced sex. No such cohort exists in the repo.
 3. A clean worm arm. Day 1 is platform confounded. The declines vanish against day 6. To settle worm, paper 2 needs a run with matched platform across ages, or a different worm dataset.
 4. A young fly bin. AFCA has 30, 50, and 70 days only. The 5-day cells belong to the separate FCA dataset and would confound dataset with age. A clean young-versus-old fly test needs one dataset that spans 5 to 70 days.
-5. PsychAD donor-level access. The donor-level PsychAD score file is gitignored and stays on Beast under data-use terms. Only the 189-row aggregate is committed. Paper 2 can use the aggregate. Donor-level re-analysis stays on Beast.
+5. PsychAD donor-level access. The donor-level PsychAD score file is gitignored and held separately by the author under data-use terms. Only the 189-row aggregate is committed. Paper 2 can use the aggregate. Donor-level re-analysis stays with the author.
 
 ## 7. Resume steps
 
@@ -72,6 +72,6 @@ Date 2026-11-30. Status: PARKED. The repository is finished. This document is th
 ## 8. Source documents
 
 1. Split plan: goals/agescape-manuscript-submission/files/two-paper-split-plan-2026-11-30.md.
-2. Phospho shortlist: goals/agescape-manuscript-submission/files/phospho-validation-shortlist-2026-11-30.md.
+2. Phospho shortlist: docs/phospho-validation-shortlist-2026-11-30.md (vendored into this repo).
 3. Repo record: goals/agescape-manuscript-submission/hidden_files/paper2-repo.json.
 4. mTOR report and design: in the repo, reports/followup-mtor-trajectory.md and docs/mtor-trajectory-test-design.md.

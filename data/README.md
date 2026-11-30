@@ -55,7 +55,39 @@ reproduce the stats (results/mtor-stats-all.csv), the verdicts
 (results/mtor-verdicts.csv), and every headline number, with no raw
 data and no input from any other paper. See the README for the exact
 commands. Re-scoring from raw counts is the only step that needs the
-files above.
+files above. One exception: the PsychAD per-year age slopes cannot be
+rebuilt from the committed aggregates; see the next section.
+
+## What cannot be reproduced from this repo alone
+
+1. PsychAD per-year age slopes. The `slope_per_year`, `slope_se`, and
+   `slope_p` columns are blank (NaN) for all 54 PsychAD verdict rows
+   and all 378 PsychAD stats rows when rebuilt from the committed
+   aggregates, and they cannot be filled from any file in this repo.
+   The slope is the OLS slope of a donor's mTORC1 score on that
+   donor's exact age in years, which needs donor-level ages. The
+   committed aggregates give only per-bin means, standard deviations,
+   and counts, with no ages. The committed
+   `results/mtor-stats-all.csv` and `results/mtor-verdicts.csv`
+   preserve the original slope values computed from the donor-level
+   file (for example OPC +0.0015 per year, Endo -0.0059 per year,
+   VLMC -0.0084 per year, all primary sensitivity, mtorc1_noncc
+   score; the same numbers appear in
+   `reports/followup-mtor-trajectory.md` section 7), but a reader
+   cannot recompute them here. No verdict depends on the slopes:
+   every verdict is decided by the old-versus-young contrast, which
+   rebuilds exactly from the by-sex aggregate. To recompute the
+   slopes, obtain the donor-level PsychAD score file
+   (`results/mtor-scores-psychad.csv`) under the AD Knowledge Portal
+   data use agreement (Synapse syn62064518) and run
+   `scripts/run_mtor_stats.py` with that file present.
+2. The per-bin cell counts (`cells_young`, `cells_mature`,
+   `cells_old`) in the PsychAD stats rows are also blank for the same
+   reason; they need the donor-level file.
+3. Re-scoring any arm from raw single-cell counts needs the raw
+   matrices listed above, which are not in this repo (about 160 GB
+   total). The committed score tables (`results/mtor-scores-*.csv`)
+   and the stats and verdicts are the reproducible layer.
 
 ## PsychAD data use
 

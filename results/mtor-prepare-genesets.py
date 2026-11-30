@@ -65,7 +65,7 @@ REPO = Path(os.environ.get("MTOR_REPO", Path(__file__).resolve().parents[1]))
 RES = REPO / "results"
 DATA_ROOT = Path(os.environ.get("MTOR_DATA_ROOT", REPO / "data"))
 DATE = "2026-11-29"
-UA = {"User-Agent": "Agescape-gene-set-prep/1.0 (research use; contact via repo)"}
+UA = {"User-Agent": "agescape-mtor-gene-set-prep/1.0 (research use; contact via repo)"}
 
 SETS = [
     "HALLMARK_MTORC1_SIGNALING",
