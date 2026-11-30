@@ -1,0 +1,7 @@
+# mTOR trajectory test: donor-level PsychAD scores are controlled access
+# results/mtor-scores-psychad-aggregate.csv is committed.
+results/mtor-scores-psychad.csv
+
+# Python bytecode
+__pycache__/
+*.pyc
