@@ -1,0 +1,25 @@
+gene,aa,pos,locprob,mean_adult,mean_mid,mean_old,old_minus_adult_log2,welch_p,anova_p,anova_q,source,note
+Akt1,S,124.0,0.997867,26.183,26.762,27.53,1.348,0.0013,0.000764559,0.01402139,STable5 Perseus,
+Akt1s1,S,92.0,0.999979,24.992,24.88,24.342,-0.65,0.1467,0.237511787,0.377014477,STable5 Perseus,
+Akt1s1,S,88.0,0.999851,24.724,24.819,24.585,-0.139,0.7858,0.901244053,0.940360463,STable5 Perseus,
+Deptor,S,265.0,0.99335,25.226,24.98,25.543,0.317,0.3918,0.521104237,0.665949118,STable5 Perseus,
+Rps6,S,235.0,1.0,27.272,26.101,25.142,-2.13,0.0062,0.061993891,0.140048059,STable5 Perseus,
+Rps6,S,236.0,0.99999,27.478,27.747,25.851,-1.627,0.114,0.072439965,0.156271895,STable5 Perseus,
+Rps6,S,236.0,0.99999,27.566,26.306,26.761,-0.805,0.0245,0.253946761,0.397602613,STable5 Perseus,
+Rps6kb1,S,424.0,0.999999,24.694,24.701,24.53,-0.164,0.5233,0.722067791,0.825496361,STable5 Perseus,
+Rptor,S,863.0,0.968859,24.663,25.862,27.038,2.375,0.0002,0.000261372,0.012663415,STable5 Perseus,
+Rptor,S,877.0,1.0,24.9,27.239,27.477,2.577,0.0188,0.006531709,0.032760915,STable5 Perseus,
+Tsc2,S,1413.0,1.0,26.194,25.858,25.241,-0.953,0.0988,0.108054074,0.207902985,STable5 Perseus,
+Tsc2,S,1389.0,0.94735,26.194,25.858,25.241,-0.953,0.0988,0.108054074,0.207825438,STable5 Perseus,
+Tsc2,S,1413.0,1.0,27.406,26.934,26.877,-0.529,0.0269,0.028945079,0.081744144,STable5 Perseus,
+Tsc2,S,1254.0,0.999814,27.429,27.396,27.215,-0.214,0.0978,0.220570791,0.356851332,STable5 Perseus,
+Tsc2,S,1252.0,0.756494,24.454,23.883,24.617,0.163,0.7176,0.283381923,0.432928721,STable5 Perseus,
+Tsc2,S,664.0,0.999593,24.672,25.09,25.811,1.14,0.061,0.178121333,0.303825925,STable5 Perseus,
+Rps6,S,240.0,,,,,-0.7,0.055,,,STable2 raw MaxQuant,only 2 of 5 old samples quantified
+Rps6,S,236.0,,,,,-0.97,0.028,,,STable2 raw MaxQuant,
+Mtor,S,2448.0,,,,,,,,,STable2 raw MaxQuant,"essentially unquantified: 1 adult, 0 old samples"
+Eif4ebp1,S,64.0,,,,,,,,,STable2 raw MaxQuant,unquantified in adults (0 of 5)
+Eif4ebp1,T,69.0,,,,,,,,,STable2 raw MaxQuant,unquantified in adults (0 of 5)
+Akt1,S,124.0,,,,,1.35,0.0013,,,STable2 raw MaxQuant,
+Rptor,S,863.0,,,,,2.06,0.0013,,,STable2 raw MaxQuant,
+Tsc2,S,664.0,,,,,0.45,0.0175,,,STable2 raw MaxQuant,

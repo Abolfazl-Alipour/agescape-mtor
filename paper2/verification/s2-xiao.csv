@@ -1,0 +1,660 @@
+FileName,Date,Quadrupole,Column,FileID,Type of acqusition,Type of modification,SampleName,Batch,MouseID,Type,Age,Region
+N20241005xiaoqi_MBPA_pool_b1_glb_90minDIA_Slot1-8_1_30189.d,20241005,Q1,C1,,DIA,glb,pool,glb_b1,-,-,-,-
+N20241005xiaoqi_MBPA_pool_glb_b2_90minDIA_Slot1-8_1_30220.d,20241005,Q1,C1,,DIA,glb,pool,glb_b2,-,-,-,-
+N20241011xiaoqi_MBPA_pool_b3_glb_90minDIA_Slot1-8_1_30265.d,20241011,Q1,C1,,DIA,glb,pool,glb_b3,-,-,-,-
+N20241019xiaoqi_MBPA_pool_b4_glb_90minDIA_Slot1-8_1_30398.d,20241019,Q1,C1,,DIA,glb,pool,glb_b4,-,-,-,-
+N20241021xiaoqi_MBPA_pool_b5_glb_90minDIA_Slot1-8_1_30431.d,20241021,Q1,C1,,DIA,glb,pool,glb_b5,-,-,-,-
+N20241021xiaoqi_MBPA_pool_b6_glb_90minDIA_Slot1-8_1_30466.d,20241021,Q1,C1,,DIA,glb,pool,glb_b6,-,-,-,-
+N20241024xiaoqi_MBPA_pool_b7_glb_90minDIA_Slot1-8_1_30501.d,20241024,Q1,C1,,DIA,glb,pool,glb_b7,-,-,-,-
+N20241112xiaoqi_MBPA_pool_b11_glb_90minDIA_Slot1-8_1_30777.d,20241112,Q1,C1,,DIA,glb,pool,glb_b11,-,-,-,-
+N20241117xiaoqi_MBPA_pool_b8_glb_90minDIA_Slot1-8_1_30811.d,20241117,Q2,C1,,DIA,glb,pool,glb_b8,-,-,-,-
+N20241119xiaoqi_MBPA217_b10_glb_90minDIA_Slot1-10_1_30847.d,20241119,Q2,C1,,DIA,glb,MBPA217,glb_b10,M25,Tert,3M,Olfactory bulb
+N20241121xiaoqi_MBPA_pool_b12_glb_90minDIA_Slot1-8_1_30873.d,20241121,Q2,C1,,DIA,glb,pool,glb_b12,-,-,-,-
+N20241123xiaoqi_MBPA_pool_b9_glb_90minDIA_Slot1-8_1_30909.d,20241123,Q2,C1,,DIA,glb,pool,glb_b9,-,-,-,-
+N20241125xiaoqi_MBPA_pool_b13_glb_90minDIA_Slot1-8_1_30947.d,20241125,Q2,C1,,DIA,glb,pool,glb_b13,-,-,-,-
+N20241128xiaoqi_MBPA_pool_b14_glb_90minDIA_Slot1-8_1_30981.d,20241128,Q2,C1,,DIA,glb,pool,glb_b14,-,-,-,-
+N20241129xiaoqi_MBPA_pool_b15_glb_90minDIA_Slot1-8_1_31015.d,20241129,Q2,C1,,DIA,glb,pool,glb_b15,-,-,-,-
+N20241013xiaoqi_MBPA_pool_b1_pho_90minDIA_Slot1-4_1_30299.d,20241013,Q1,C1,,DIA,pho,pool,pho_b1,-,-,-,-
+N20241015xiaoqi_MBPA_pool_b2_pho_90minDIA_Slot1-4_1_30333.d,20241015,Q1,C1,,DIA,pho,pool,pho_b2,-,-,-,-
+N20241017xiaoqi_MBPA_pool_b3_pho_90minDIA_Slot1-4_1_30364.d,20241017,Q1,C1,,DIA,pho,pool,pho_b3,-,-,-,-
+N20241027xiaoqi_MBPA_pool_b4_pho_90minDIA_Slot1-4_1_30538.d,20241027,Q1,C1,,DIA,pho,pool,pho_b4,-,-,-,-
+N20241030xiaoqi_MBPA_pool_b5_pho_90minDIA_Slot1-4_1_30569.d,20241030,Q1,C1,,DIA,pho,pool,pho_b5,-,-,-,-
+N20241101xiaoqi_MBPA_pool_b6_pho_90minDIA_Slot1-4_1_30604.d,20241101,Q1,C1,,DIA,pho,pool,pho_b6,-,-,-,-
+N20241104xiaoqi_MBPA_pool_b7_pho_90minDIA_Slot1-4_1_30642.d,20241104,Q1,C1,,DIA,pho,pool,pho_b7,-,-,-,-
+N20241202xiaoqi_MBPA_pool_b8_pho_90minDIA_Slot1-4_1_31050.d,20241202,Q2,C1,,DIA,pho,pool,pho_b8,-,-,-,-
+N20241204xiaoqi_MBPA_pool_b9_pho_90minDIA_Slot1-4_1_31089.d,20241204,Q2,C1,,DIA,pho,pool,pho_b9,-,-,-,-
+N20241204xiaoqi_MBPA_pool_b9_pho_90minDIA_Slot1-4_1_31107.d,20241204,Q2,C2,,DIA,pho,pool,pho_b9,-,-,-,-
+N20241208xiaoqi_MBPA_pool_b10_pho_90minDIA_Slot1-4_1_31138.d,20241208,Q2,C2,,DIA,pho,pool,pho_b10,-,-,-,-
+N20241209xiaoqi_MBPA_pool_b11_pho_90minDIA_Slot1-4_1_31172.d,20241209,Q2,C2,,DIA,pho,pool,pho_b11,-,-,-,-
+N20241215xiaoqi_MBPA_pool_b12_pho_90minDIA_Slot1-4_1_31212.d,20241215,Q2,C2,,DIA,pho,pool,pho_b12,-,-,-,-
+N20241217xiaoqi_MBPA_pool_b13_pho_90minDIA_Slot1-4_1_31246.d,20241217,Q2,C2,,DIA,pho,pool,pho_b13,-,-,-,-
+N20241219xiaoqi_MBPA_pool_b14_pho_90minDIA_Slot1-4_1_31277.d,20241219,Q2,C2,,DIA,pho,pool,pho_b14,-,-,-,-
+N20241222xiaoqi_MBPA_pool_b15_pho_90minDIA_Slot1-4_1_31312.d,20241222,Q2,C2,,DIA,pho,pool,pho_b15,-,-,-,-
+N20241123xiaoqi_MBPA209_b9_glb_90minDIA_Slot1-26_1_30934.d,20241123,Q2,C1,,DIA,glb,MBPA209,glb_b9,M11,W,3M,medulla
+N20241011xiaoqi_MBPA071_b3_glb_90minDIA_Slot1-32_1_30293.d,20241011,Q1,C1,,DIA,glb,MBPA071,glb_b3,M17,Tert,6M,medulla
+N20241011xiaoqi_MBPA049_b3_glb_90minDIA_Slot1-10_1_30266.d,20241011,Q1,C1,,DIA,glb,MBPA049,glb_b3,M18,W,3M,medulla
+N20241005xiaoqi_MBPA004_b1_glb_90minDIA_Slot1-13_1_30194.d,20241005,Q1,C1,,DIA,glb,MBPA004,glb_b1,M19,W,3M,medulla
+N20241119xiaoqi_MBPA219_b10_glb_90minDIA_Slot1-12_1_30849.d,20241119,Q2,C1,,DIA,glb,MBPA219,glb_b10,M6,W,12M,hippocampus
+N20241119xiaoqi_MBPA220_b10_glb_90minDIA_Slot1-13_1_30851.d,20241119,Q2,C1,,DIA,glb,MBPA220,glb_b10,M2,W,18M,medulla
+N20241024xiaoqi_MBPA156_b7_glb_90minDIA_Slot2-30_1_30516.d,20241024,Q1,C1,,DIA,glb,MBPA156,glb_b7,M21,Tert,6M,medulla
+N20241019xiaoqi_MBPA081_b4_glb_90minDIA_Slot1-18_1_30409.d,20241019,Q1,C1,,DIA,glb,MBPA081,glb_b4,M24,Tert,3M,medulla
+N20241117xiaoqi_MBPA190_b8_glb_90minDIA_Slot1-31_1_30839.d,20241117,Q2,C1,,DIA,glb,MBPA190,glb_b8,M25,Tert,3M,medulla
+N20241021xiaoqi_MBPA114_b5_glb_90minDIA_Slot2-36_1_30457.d,20241021,Q1,C1,,DIA,glb,MBPA114,glb_b5,M26,Tert,3M,medulla
+N20241112xiaoqi_MBPA260_b11_glb_90minDIA_Slot2-38_1_30802.d,20241112,Q1,C1,,DIA,glb,MBPA260,glb_b11,M3,W,18M,medulla
+N20241125xiaoqi_MBPA311_b13_glb_90minDIA_Slot2-41_1_30978.d,20241125,Q2,C1,,DIA,glb,MBPA311,glb_b13,M30,Tert,6W,medulla
+N20241129xiaoqi_MBPA351_b15_glb_90minDIA_Slot2-33_1_31033.d,20241129,Q2,C1,,DIA,glb,MBPA351,glb_b15,M31,Tert,6W,medulla
+N20241121xiaoqi_MBPA283_b12_glb_90minDIA_Slot2-37_1_30896.d,20241121,Q2,C1,,DIA,glb,MBPA283,glb_b12,M32,Tert,6W,medulla
+N20241121xiaoqi_MBPA266_b12_glb_90minDIA_Slot2-20_1_30875.d,20241121,Q2,C1,,DIA,glb,MBPA266,glb_b12,M33,W,6W,medulla
+N20241125xiaoqi_MBPA294_b13_glb_90minDIA_Slot2-24_1_30954.d,20241125,Q2,C1,,DIA,glb,MBPA294,glb_b13,M35,W,6W,medulla
+N20241129xiaoqi_MBPA358_b15_glb_90minDIA_Slot2-40_1_31042.d,20241129,Q2,C1,,DIA,glb,MBPA358,glb_b15,M36,W,6W,medulla
+N20241024xiaoqi_MBPA160_b7_glb_90minDIA_Slot2-34_1_30521.d,20241024,Q1,C1,,DIA,glb,MBPA160,glb_b7,M4,W,12M,medulla
+N20241005xiaoqi_MBPA002_b1_glb_90minDIA_Slot1-11_1_30191.d,20241005,Q1,C1,,DIA,glb,MBPA002,glb_b1,M5,W,12M,medulla
+N20241005xiaoqi_MBPA043_glb_b2_90minDIA_Slot2-37_1_30248.d,20241005,Q1,C1,,DIA,glb,MBPA043,glb_b2,M6,W,12M,medulla
+N20241117xiaoqi_MBPA169_b8_glb_90minDIA_Slot1-10_1_30812.d,20241117,Q2,C1,,DIA,glb,MBPA169,glb_b8,M7,W,6M,medulla
+N20241024xiaoqi_MBPA146_b7_glb_90minDIA_Slot2-20_1_30503.d,20241024,Q1,C1,,DIA,glb,MBPA146,glb_b7,M8,W,6M,medulla
+N20241119xiaoqi_MBPA221_b10_glb_90minDIA_Slot1-14_1_30853.d,20241119,Q2,C1,,DIA,glb,MBPA221,glb_b10,M24,Tert,3M,Thalamus
+N20241208xiaoqi_MBPA223_b10_pho_90minDIA_Slot1-16_1_31146.d,20241208,Q2,C2,,DIA,pho,MBPA223,pho_b10,M1,W,18M,medulla
+N20241204xiaoqi_MBPA209_b9_pho_90minDIA_Slot2-35_1_31128.d,20241204,Q2,C2,,DIA,pho,MBPA209,pho_b9,M11,W,3M,medulla
+N20241017xiaoqi_MBPA071_b3_pho_90minDIA_Slot2-41_1_30392.d,20241017,Q1,C1,,DIA,pho,MBPA071,pho_b3,M17,Tert,6M,medulla
+N20241017xiaoqi_MBPA049_b3_pho_90minDIA_Slot2-19_1_30365.d,20241017,Q1,C1,,DIA,pho,MBPA049,pho_b3,M18,W,3M,medulla
+N20241013xiaoqi_MBPA004_b1_pho_90minDIA_Slot2-22_1_30304.d,20241013,Q1,C1,,DIA,pho,MBPA004,pho_b1,M19,W,3M,medulla
+N20241208xiaoqi_MBPA220_b10_pho_90minDIA_Slot1-13_1_31143.d,20241208,Q2,C2,,DIA,pho,MBPA220,pho_b10,M2,W,18M,medulla
+N20241208xiaoqi_MBPA231_b10_pho_90minDIA_Slot1-24_1_31156.d,20241208,Q2,C2,,DIA,pho,MBPA231,pho_b10,M20,Tert,6M,medulla
+N20241104xiaoqi_MBPA156_b7_pho_90minDIA_Slot2-30_1_30657.d,20241104,Q1,C1,,DIA,pho,MBPA156,pho_b7,M21,Tert,6M,medulla
+N20241027xiaoqi_MBPA081_b4_pho_90minDIA_Slot1-18_1_30549.d,20241027,Q1,C1,,DIA,pho,MBPA081,pho_b4,M24,Tert,3M,medulla
+N20241202xiaoqi_MBPA190_b8_pho_90minDIA_Slot1-31_1_31081.d,20241202,Q2,C1,,DIA,pho,MBPA190,pho_b8,M25,Tert,3M,medulla
+N20241030xiaoqi_MBPA114_b5_pho_90minDIA_Slot2-36_1_30592.d,20241030,Q1,C1,,DIA,pho,MBPA114,pho_b5,M26,Tert,3M,medulla
+N20241209xiaoqi_MBPA260_b11_pho_90minDIA_Slot2-38_1_31202.d,20241209,Q2,C2,,DIA,pho,MBPA260,pho_b11,M3,W,18M,medulla
+N20241217xiaoqi_MBPA311_b13_pho_90minDIA_Slot2-41_1_31274.d,20241217,Q2,C2,,DIA,pho,MBPA311,pho_b13,M30,Tert,6W,medulla
+N20241222xiaoqi_MBPA351_b15_pho_90minDIA_Slot2-33_1_31335.d,20241222,Q2,C2,,DIA,pho,MBPA351,pho_b15,M31,Tert,6W,medulla
+N20241215xiaoqi_MBPA283_b12_pho_90minDIA_Slot1-28_1_31235.d,20241215,Q2,C2,,DIA,pho,MBPA283,pho_b12,M32,Tert,6W,medulla
+N20241215xiaoqi_MBPA266_b12_pho_90minDIA_Slot1-11_1_31214.d,20241215,Q2,C2,,DIA,pho,MBPA266,pho_b12,M33,W,6W,medulla
+N20241217xiaoqi_MBPA294_b13_pho_90minDIA_Slot2-24_1_31253.d,20241217,Q2,C2,,DIA,pho,MBPA294,pho_b13,M35,W,6W,medulla
+N20241222xiaoqi_MBPA358_b15_pho_90minDIA_Slot2-40_1_31344.d,20241222,Q2,C2,,DIA,pho,MBPA358,pho_b15,M36,W,6W,medulla
+N20241104xiaoqi_MBPA160_b7_pho_90minDIA_Slot2-34_1_30662.d,20241104,Q1,C1,,DIA,pho,MBPA160,pho_b7,M4,W,12M,medulla
+N20241013xiaoqi_MBPA002_b1_pho_90minDIA_Slot2-20_1_30301.d,20241013,Q1,C1,,DIA,pho,MBPA002,pho_b1,M5,W,12M,medulla
+N20241015xiaoqi_MBPA043_b2_pho_90minDIA_Slot1-28_1_30356.d,20241015,Q1,C1,,DIA,pho,MBPA043,pho_b2,M6,W,12M,medulla
+N20241202xiaoqi_MBPA169_b8_pho_90minDIA_Slot1-10_1_31051.d,20241202,Q2,C1,,DIA,pho,MBPA169,pho_b8,M7,W,6M,medulla
+N20241104xiaoqi_MBPA146_b7_pho_90minDIA_Slot2-20_1_30644.d,20241104,Q1,C1,,DIA,pho,MBPA146,pho_b7,M8,W,6M,medulla
+N20241208xiaoqi_MBPA235_b10_pho_90minDIA_Slot1-28_1_31161.d,20241208,Q2,C2,,DIA,pho,MBPA235,pho_b10,M9,W,6M,medulla
+N20241005xiaoqi_MBPA026_glb_b2_90minDIA_Slot2-20_1_30222.d,20241005,Q1,C1,,DIA,glb,MBPA026,glb_b2,M1,W,18M,Cerebellum
+N20241005xiaoqi_MBPA026_glb_b2_90minDIA_Slot2-20_1_30257.d,20241005,Q1,C1,,DIA,glb,MBPA026,glb_b2,M1,W,18M,Cerebellum
+N20241117xiaoqi_MBPA185_b8_glb_90minDIA_Slot1-26_1_30833.d,20241117,Q2,C1,,DIA,glb,MBPA185,glb_b8,M11,W,3M,Cerebellum
+N20241119xiaoqi_MBPA223_b10_glb_90minDIA_Slot1-16_1_30855.d,20241119,Q2,C1,,DIA,glb,MBPA223,glb_b10,M1,W,18M,medulla
+N20241123xiaoqi_MBPA195_b9_glb_90minDIA_Slot1-12_1_30912.d,20241123,Q2,C1,,DIA,glb,MBPA195,glb_b9,M17,Tert,6M,Cerebellum
+N20241112xiaoqi_MBPA247_b11_glb_90minDIA_Slot2-25_1_30785.d,20241112,Q1,C1,,DIA,glb,MBPA247,glb_b11,M18,W,3M,Cerebellum
+N20241021xiaoqi_MBPA143_b6_glb_90minDIA_Slot1-32_1_30494.d,20241021,Q1,C1,,DIA,glb,MBPA143,glb_b6,M19,W,3M,Cerebellum
+N20241021xiaoqi_MBPA106_b5_glb_90minDIA_Slot2-28_1_30446.d,20241021,Q1,C1,,DIA,glb,MBPA106,glb_b5,M2,W,18M,Cerebellum
+N20241005xiaoqi_MBPA025_glb_b2_90minDIA_Slot2-19_1_30221.d,20241005,Q1,C1,,DIA,glb,MBPA025,glb_b2,M20,Tert,6M,Cerebellum
+N20241005xiaoqi_MBPA025_glb_b2_90minDIA_Slot2-19_1_30256.d,20241005,Q1,C1,,DIA,glb,MBPA025,glb_b2,M20,Tert,6M,Cerebellum
+N20241021xiaoqi_MBPA120_b5_glb_90minDIA_Slot2-42_1_30464.d,20241021,Q1,C1,,DIA,glb,MBPA120,glb_b5,M21,Tert,6M,Cerebellum
+N20241021xiaoqi_MBPA125_b6_glb_90minDIA_Slot1-14_1_30472.d,20241021,Q1,C1,,DIA,glb,MBPA125,glb_b6,M24,Tert,3M,Cerebellum
+N20241123xiaoqi_MBPA212_b9_glb_90minDIA_Slot1-29_1_30938.d,20241123,Q2,C1,,DIA,glb,MBPA212,glb_b9,M25,Tert,3M,Cerebellum
+N20241021xiaoqi_MBPA127_b6_glb_90minDIA_Slot1-16_1_30474.d,20241021,Q1,C1,,DIA,glb,MBPA127,glb_b6,M26,Tert,3M,Cerebellum
+N20241011xiaoqi_MBPA060_b3_glb_90minDIA_Slot1-21_1_30280.d,20241011,Q1,C1,,DIA,glb,MBPA060,glb_b3,M3,W,18M,Cerebellum
+N20241128xiaoqi_MBPA320_b14_glb_90minDIA_Slot1-17_1_30991.d,20241128,Q2,C1,,DIA,glb,MBPA320,glb_b14,M30,Tert,6W,Cerebellum
+N20241128xiaoqi_MBPA316_b14_glb_90minDIA_Slot1-13_1_30986.d,20241128,Q2,C1,,DIA,glb,MBPA316,glb_b14,M31,Tert,6W,Cerebellum
+N20241125xiaoqi_MBPA293_b13_glb_90minDIA_Slot2-23_1_30953.d,20241125,Q2,C1,,DIA,glb,MBPA293,glb_b13,M32,Tert,6W,Cerebellum
+N20241125xiaoqi_MBPA300_b13_glb_90minDIA_Slot2-30_1_30962.d,20241125,Q2,C1,,DIA,glb,MBPA300,glb_b13,M33,W,6W,Cerebellum
+N20241121xiaoqi_MBPA286_b12_glb_90minDIA_Slot2-40_1_30900.d,20241121,Q2,C1,,DIA,glb,MBPA286,glb_b12,M35,W,6W,Cerebellum
+N20241129xiaoqi_MBPA348_b15_glb_90minDIA_Slot2-30_1_31030.d,20241129,Q2,C1,,DIA,glb,MBPA348,glb_b15,M36,W,6W,Cerebellum
+N20241024xiaoqi_MBPA153_b7_glb_90minDIA_Slot2-27_1_30512.d,20241024,Q1,C1,,DIA,glb,MBPA153,glb_b7,M4,W,12M,Cerebellum
+N20241112xiaoqi_MBPA255_b11_glb_90minDIA_Slot2-33_1_30795.d,20241112,Q1,C1,,DIA,glb,MBPA255,glb_b11,M5,W,12M,Cerebellum
+N20241123xiaoqi_MBPA215_b9_glb_90minDIA_Slot1-32_1_30941.d,20241123,Q2,C1,,DIA,glb,MBPA215,glb_b9,M6,W,12M,Cerebellum
+N20241112xiaoqi_MBPA262_b11_glb_90minDIA_Slot2-40_1_30804.d,20241112,Q1,C1,,DIA,glb,MBPA262,glb_b11,M7,W,6M,Cerebellum
+N20241021xiaoqi_MBPA107_b5_glb_90minDIA_Slot2-29_1_30447.d,20241021,Q1,C1,,DIA,glb,MBPA107,glb_b5,M8,W,6M,Cerebellum
+N20241019xiaoqi_MBPA094_b4_glb_90minDIA_Slot1-31_1_30427.d,20241019,Q1,C1,,DIA,glb,MBPA094,glb_b4,M9,W,6M,Cerebellum
+N20241015xiaoqi_MBPA026_b2_pho_90minDIA_Slot1-11_1_30335.d,20241015,Q1,C1,,DIA,pho,MBPA026,pho_b2,M1,W,18M,Cerebellum
+N20241202xiaoqi_MBPA185_b8_pho_90minDIA_Slot1-26_1_31075.d,20241202,Q2,C1,,DIA,pho,MBPA185,pho_b8,M11,W,3M,Cerebellum
+N20241204xiaoqi_MBPA195_b9_pho_90minDIA_Slot2-21_1_31110.d,20241204,Q2,C2,,DIA,pho,MBPA195,pho_b9,M17,Tert,6M,Cerebellum
+N20241209xiaoqi_MBPA247_b11_pho_90minDIA_Slot2-25_1_31211.d,20241209,Q2,C2,,DIA,pho,MBPA247,pho_b11,M18,W,3M,Cerebellum
+N20241101xiaoqi_MBPA143_b6_pho_90minDIA_Slot1-32_1_30632.d,20241101,Q1,C1,,DIA,pho,MBPA143,pho_b6,M19,W,3M,Cerebellum
+N20241030xiaoqi_MBPA106_b5_pho_90minDIA_Slot2-28_1_30582.d,20241030,Q1,C1,,DIA,pho,MBPA106,pho_b5,M2,W,18M,Cerebellum
+N20241015xiaoqi_MBPA025_b2_pho_90minDIA_Slot1-10_1_30334.d,20241015,Q1,C1,,DIA,pho,MBPA025,pho_b2,M20,Tert,6M,Cerebellum
+N20241030xiaoqi_MBPA120_b5_pho_90minDIA_Slot2-42_1_30599.d,20241030,Q1,C1,,DIA,pho,MBPA120,pho_b5,M21,Tert,6M,Cerebellum
+N20241101xiaoqi_MBPA125_b6_pho_90minDIA_Slot1-14_1_30610.d,20241101,Q1,C1,,DIA,pho,MBPA125,pho_b6,M24,Tert,3M,Cerebellum
+N20241204xiaoqi_MBPA212_b9_pho_90minDIA_Slot2-38_1_31132.d,20241204,Q2,C2,,DIA,pho,MBPA212,pho_b9,M25,Tert,3M,Cerebellum
+N20241101xiaoqi_MBPA127_b6_pho_90minDIA_Slot1-16_1_30612.d,20241101,Q1,C1,,DIA,pho,MBPA127,pho_b6,M26,Tert,3M,Cerebellum
+N20241017xiaoqi_MBPA060_b3_pho_90minDIA_Slot2-30_1_30379.d,20241017,Q1,C1,,DIA,pho,MBPA060,pho_b3,M3,W,18M,Cerebellum
+N20241219xiaoqi_MBPA320_b14_pho_90minDIA_Slot1-17_1_31291.d,20241219,Q2,C2,,DIA,pho,MBPA320,pho_b14,M30,Tert,6W,Cerebellum
+N20241219xiaoqi_MBPA316_b14_pho_90minDIA_Slot1-13_1_31282.d,20241219,Q2,C2,,DIA,pho,MBPA316,pho_b14,M31,Tert,6W,Cerebellum
+N20241217xiaoqi_MBPA293_b13_pho_90minDIA_Slot2-23_1_31252.d,20241217,Q2,C2,,DIA,pho,MBPA293,pho_b13,M32,Tert,6W,Cerebellum
+N20241217xiaoqi_MBPA300_b13_pho_90minDIA_Slot2-30_1_31261.d,20241217,Q2,C2,,DIA,pho,MBPA300,pho_b13,M33,W,6W,Cerebellum
+N20241215xiaoqi_MBPA286_b12_pho_90minDIA_Slot1-31_1_31239.d,20241215,Q2,C2,,DIA,pho,MBPA286,pho_b12,M35,W,6W,Cerebellum
+N20241222xiaoqi_MBPA348_b15_pho_90minDIA_Slot2-30_1_31327.d,20241222,Q2,C2,,DIA,pho,MBPA348,pho_b15,M36,W,6W,Cerebellum
+N20241104xiaoqi_MBPA153_b7_pho_90minDIA_Slot2-27_1_30653.d,20241104,Q1,C1,,DIA,pho,MBPA153,pho_b7,M4,W,12M,Cerebellum
+N20241209xiaoqi_MBPA255_b11_pho_90minDIA_Slot2-33_1_31195.d,20241209,Q2,C2,,DIA,pho,MBPA255,pho_b11,M5,W,12M,Cerebellum
+N20241204xiaoqi_MBPA215_b9_pho_90minDIA_Slot2-41_1_31135.d,20241204,Q2,C2,,DIA,pho,MBPA215,pho_b9,M6,W,12M,Cerebellum
+N20241209xiaoqi_MBPA262_b11_pho_90minDIA_Slot2-40_1_31204.d,20241209,Q2,C2,,DIA,pho,MBPA262,pho_b11,M7,W,6M,Cerebellum
+N20241030xiaoqi_MBPA107_b5_pho_90minDIA_Slot2-29_1_30583.d,20241030,Q1,C1,,DIA,pho,MBPA107,pho_b5,M8,W,6M,Cerebellum
+N20241027xiaoqi_MBPA094_b4_pho_90minDIA_Slot1-31_1_30565.d,20241027,Q1,C1,,DIA,pho,MBPA094,pho_b4,M9,W,6M,Cerebellum
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M1_Slot2-1_1_31755.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M1,W,18M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M11_Slot2-11_1_31768.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M11,W,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M17_Slot2-15_1_31773.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M17,Tert,6M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M18_Slot2-16_1_31774.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M18,W,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M19_Slot2-17_1_31776.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M19,W,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M2_Slot2-2_1_31756.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M2,W,18M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M20_Slot2-18_1_31777.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M20,Tert,6M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M21_Slot2-37_1_31778.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M21,Tert,6M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M24_Slot2-40_1_31782.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M24,Tert,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M25_Slot2-41_1_31783.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M25,Tert,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M26_Slot2-42_1_31784.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M26,Tert,3M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M3_Slot2-3_1_31757.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M3,W,18M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M30_Slot2-46_1_31789.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M30,Tert,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M31_Slot2-47_1_31791.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M31,Tert,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M32_Slot2-48_1_31792.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M32,Tert,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M33_Slot2-49_1_31797.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M33,W,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M35_Slot2-50_1_31798.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M35,W,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M36_Slot2-51_1_31799.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M36,W,6W,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M4_Slot2-4_1_31758.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M4,W,12M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M5_Slot2-5_1_31760.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M5,W,12M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M6_Slot2-6_1_31761.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M6,W,12M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M7_Slot2-7_1_31763.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M7,W,6M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M8_Slot2-8_1_31764.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M8,W,6M,Cortex
+N20250119xiaoq_xiangwr_MBPA_DIA_90min_ace_cortex_M9_Slot2-9_1_31766.d,20250119,Q2,C2,,DIA,ace,-,ace_b2,M9,W,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M1_Slot2-1_1_31528.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M1,W,18M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M11_Slot2-11_1_31543.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M11,W,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M17_Slot2-15_1_31548.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M17,Tert,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M18_Slot2-16_1_31549.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M18,W,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M19_Slot2-17_1_31551.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M19,W,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M2_Slot2-2_1_31529.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M2,W,18M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M20_Slot2-18_1_31552.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M20,Tert,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M21_Slot2-37_1_31553.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M21,Tert,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M24_Slot2-40_1_31557.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M24,Tert,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M25_Slot2-41_1_31558.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M25,Tert,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M26_Slot2-42_1_31559.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M26,Tert,3M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M3_Slot2-3_1_31530.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M3,W,18M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M30_Slot2-46_1_31564.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M30,Tert,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M31_Slot2-47_1_31572.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M31,Tert,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M32_Slot2-48_1_31575.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M32,Tert,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M33_Slot2-49_1_31576.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M33,W,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M35_Slot2-50_1_31577.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M35,W,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M36_Slot2-51_1_31578.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M36,W,6W,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M4_Slot2-4_1_31531.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M4,W,12M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M5_Slot2-5_1_31533.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M5,W,12M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M6_Slot2-6_1_31534.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M6,W,12M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M7_Slot2-7_1_31535.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M7,W,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M8_Slot2-8_1_31536.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M8,W,6M,Cortex
+N20250103xiaoq_xiangwr_MBPA_DIA_90min_ubi_cortex_M9_Slot2-9_1_31541.d,20250103,Q2,C2,,DIA,ubi,-,ubi_b1,M9,W,6M,Cortex
+N20241112xiaoqi_MBPA264_b11_glb_90minDIA_Slot2-42_1_30806.d,20241112,Q1,C1,,DIA,glb,MBPA264,glb_b11,M1,W,18M,CPU
+N20241024xiaoqi_MBPA159_b7_glb_90minDIA_Slot2-33_1_30519.d,20241024,Q1,C1,,DIA,glb,MBPA159,glb_b7,M11,W,3M,CPU
+N20241005xiaoqi_MBPA033_glb_b2_90minDIA_Slot2-27_1_30236.d,20241005,Q1,C1,,DIA,glb,MBPA033,glb_b2,M17,Tert,6M,CPU
+N20241117xiaoqi_MBPA189_b8_glb_90minDIA_Slot1-30_1_30838.d,20241117,Q2,C1,,DIA,glb,MBPA189,glb_b8,M18,W,3M,CPU
+N20241021xiaoqi_MBPA129_b6_glb_90minDIA_Slot1-18_1_30477.d,20241021,Q1,C1,,DIA,glb,MBPA129,glb_b6,M19,W,3M,CPU
+N20241021xiaoqi_MBPA110_b5_glb_90minDIA_Slot2-32_1_30452.d,20241021,Q1,C1,,DIA,glb,MBPA110,glb_b5,M2,W,18M,CPU
+N20241011xiaoqi_MBPA057_b3_glb_90minDIA_Slot1-18_1_30276.d,20241011,Q1,C1,,DIA,glb,MBPA057,glb_b3,M20,Tert,6M,CPU
+N20241123xiaoqi_MBPA216_b9_glb_90minDIA_Slot1-33_1_30942.d,20241123,Q2,C1,,DIA,glb,MBPA216,glb_b9,M21,Tert,6M,CPU
+N20241021xiaoqi_MBPA111_b5_glb_90minDIA_Slot2-33_1_30453.d,20241021,Q1,C1,,DIA,glb,MBPA111,glb_b5,M24,Tert,3M,CPU
+N20241021xiaoqi_MBPA131_b6_glb_90minDIA_Slot1-20_1_30479.d,20241021,Q1,C1,,DIA,glb,MBPA131,glb_b6,M25,Tert,3M,CPU
+N20241011xiaoqi_MBPA050_b3_glb_90minDIA_Slot1-11_1_30267.d,20241011,Q1,C1,,DIA,glb,MBPA050,glb_b3,M26,Tert,3M,CPU
+N20241021xiaoqi_MBPA135_b6_glb_90minDIA_Slot1-24_1_30484.d,20241021,Q1,C1,,DIA,glb,MBPA135,glb_b6,M3,W,18M,CPU
+N20241125xiaoqi_MBPA295_b13_glb_90minDIA_Slot2-25_1_30955.d,20241125,Q2,C1,,DIA,glb,MBPA295,glb_b13,M30,Tert,6W,CPU
+N20241129xiaoqi_MBPA341_b15_glb_90minDIA_Slot2-23_1_31021.d,20241129,Q2,C1,,DIA,glb,MBPA341,glb_b15,M31,Tert,6W,CPU
+N20241128xiaoqi_MBPA334_b14_glb_90minDIA_Slot1-31_1_31008.d,20241128,Q2,C1,,DIA,glb,MBPA334,glb_b14,M32,Tert,6W,CPU
+N20241128xiaoqi_MBPA327_b14_glb_90minDIA_Slot1-24_1_30999.d,20241128,Q2,C1,,DIA,glb,MBPA327,glb_b14,M33,W,6W,CPU
+N20241129xiaoqi_MBPA363_b16_glb_90minDIA_Slot2-48_1_31086.d,20241129,Q2,C1,,DIA,glb,MBPA363,glb_b16,M35,W,6W,CPU
+N20241129xiaoqi_MBPA343_b15_glb_90minDIA_Slot2-25_1_31023.d,20241129,Q2,C1,,DIA,glb,MBPA343,glb_b15,M36,W,6W,CPU
+N20241005xiaoqi_MBPA046_glb_b2_90minDIA_Slot2-40_1_30252.d,20241005,Q1,C1,,DIA,glb,MBPA046,glb_b2,M4,W,12M,CPU
+N20241005xiaoqi_MBPA032_glb_b2_90minDIA_Slot2-26_1_30235.d,20241005,Q1,C1,,DIA,glb,MBPA032,glb_b2,M5,W,12M,CPU
+N20241021xiaoqi_MBPA097_b5_glb_90minDIA_Slot2-19_1_30432.d,20241021,Q1,C1,,DIA,glb,MBPA097,glb_b5,M6,W,12M,CPU
+N20241021xiaoqi_MBPA104_b5_glb_90minDIA_Slot2-26_1_30444.d,20241021,Q1,C1,,DIA,glb,MBPA104,glb_b5,M7,W,6M,CPU
+N20241117xiaoqi_MBPA178_b8_glb_90minDIA_Slot1-19_1_30823.d,20241117,Q2,C1,,DIA,glb,MBPA178,glb_b8,M8,W,6M,CPU
+N20241019xiaoqi_MBPA095_b4_glb_90minDIA_Slot1-32_1_30428.d,20241019,Q1,C1,,DIA,glb,MBPA095,glb_b4,M9,W,6M,CPU
+N20241209xiaoqi_MBPA264_b11_pho_90minDIA_Slot2-42_1_31206.d,20241209,Q2,C2,,DIA,pho,MBPA264,pho_b11,M1,W,18M,CPU
+N20241104xiaoqi_MBPA159_b7_pho_90minDIA_Slot2-33_1_30660.d,20241104,Q1,C1,,DIA,pho,MBPA159,pho_b7,M11,W,3M,CPU
+N20241015xiaoqi_MBPA033_b2_pho_90minDIA_Slot1-18_1_30344.d,20241015,Q1,C1,,DIA,pho,MBPA033,pho_b2,M17,Tert,6M,CPU
+N20241202xiaoqi_MBPA189_b8_pho_90minDIA_Slot1-30_1_31080.d,20241202,Q2,C1,,DIA,pho,MBPA189,pho_b8,M18,W,3M,CPU
+N20241101xiaoqi_MBPA129_b6_pho_90minDIA_Slot1-18_1_30615.d,20241101,Q1,C1,,DIA,pho,MBPA129,pho_b6,M19,W,3M,CPU
+N20241030xiaoqi_MBPA110_b5_pho_90minDIA_Slot2-32_1_30587.d,20241030,Q1,C1,,DIA,pho,MBPA110,pho_b5,M2,W,18M,CPU
+N20241017xiaoqi_MBPA057_b3_pho_90minDIA_Slot2-27_1_30375.d,20241017,Q1,C1,,DIA,pho,MBPA057,pho_b3,M20,Tert,6M,CPU
+N20241204xiaoqi_MBPA216_b9_pho_90minDIA_Slot2-42_1_31136.d,20241204,Q2,C2,,DIA,pho,MBPA216,pho_b9,M21,Tert,6M,CPU
+N20241030xiaoqi_MBPA111_b5_pho_90minDIA_Slot2-33_1_30589.d,20241030,Q1,C1,,DIA,pho,MBPA111,pho_b5,M24,Tert,3M,CPU
+N20241101xiaoqi_MBPA131_b6_pho_90minDIA_Slot1-20_1_30617.d,20241101,Q1,C1,,DIA,pho,MBPA131,pho_b6,M25,Tert,3M,CPU
+N20241017xiaoqi_MBPA050_b3_pho_90minDIA_Slot2-20_1_30366.d,20241017,Q1,C1,,DIA,pho,MBPA050,pho_b3,M26,Tert,3M,CPU
+N20241101xiaoqi_MBPA135_b6_pho_90minDIA_Slot1-24_1_30622.d,20241101,Q1,C1,,DIA,pho,MBPA135,pho_b6,M3,W,18M,CPU
+N20241217xiaoqi_MBPA295_b13_pho_90minDIA_Slot2-25_1_31254.d,20241217,Q2,C2,,DIA,pho,MBPA295,pho_b13,M30,Tert,6W,CPU
+N20241222xiaoqi_MBPA341_b15_pho_90minDIA_Slot2-23_1_31318.d,20241222,Q2,C2,,DIA,pho,MBPA341,pho_b15,M31,Tert,6W,CPU
+N20241219xiaoqi_MBPA334_b14_pho_90minDIA_Slot1-31_1_31308.d,20241219,Q2,C2,,DIA,pho,MBPA334,pho_b14,M32,Tert,6W,CPU
+N20241219xiaoqi_MBPA327_b14_pho_90minDIA_Slot1-24_1_31299.d,20241219,Q2,C2,,DIA,pho,MBPA327,pho_b14,M33,W,6W,CPU
+N20241222xiaoqi_MBPA363_b15_pho_90minDIA_Slot2-45_1_31350.d,20241222,Q2,C2,,DIA,pho,MBPA363,pho_b15,M35,W,6W,CPU
+N20241222xiaoqi_MBPA343_b15_pho_90minDIA_Slot2-25_1_31320.d,20241222,Q2,C2,,DIA,pho,MBPA343,pho_b15,M36,W,6W,CPU
+N20241015xiaoqi_MBPA046_b2_pho_90minDIA_Slot1-31_1_30360.d,20241015,Q1,C1,,DIA,pho,MBPA046,pho_b2,M4,W,12M,CPU
+N20241015xiaoqi_MBPA032_b2_pho_90minDIA_Slot1-17_1_30343.d,20241015,Q1,C1,,DIA,pho,MBPA032,pho_b2,M5,W,12M,CPU
+N20241030xiaoqi_MBPA097_b5_pho_90minDIA_Slot2-19_1_30570.d,20241030,Q1,C1,,DIA,pho,MBPA097,pho_b5,M6,W,12M,CPU
+N20241030xiaoqi_MBPA104_b5_pho_90minDIA_Slot2-26_1_30580.d,20241030,Q1,C1,,DIA,pho,MBPA104,pho_b5,M7,W,6M,CPU
+N20241202xiaoqi_MBPA178_b8_pho_90minDIA_Slot1-19_1_31062.d,20241202,Q2,C1,,DIA,pho,MBPA178,pho_b8,M8,W,6M,CPU
+N20241027xiaoqi_MBPA095_b4_pho_90minDIA_Slot1-32_1_30566.d,20241027,Q1,C1,,DIA,pho,MBPA095,pho_b4,M9,W,6M,CPU
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M1_Slot2-1_1_31693.d,20250115,Q2,C2,,DIA,ace,MBPA136,ace_b1,M1,W,18M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M11_Slot2-11_1_31705.d,20250115,Q2,C2,,DIA,ace,MBPA073,ace_b1,M11,W,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M17_Slot2-15_1_31726.d,20250115,Q2,C2,,DIA,ace,MBPA021,ace_b1,M17,Tert,6M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M18_Slot2-16_1_31727.d,20250115,Q2,C2,,DIA,ace,MBPA089,ace_b1,M18,W,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M19_Slot2-17_1_31734.d,20250115,Q2,C2,,DIA,ace,MBPA252,ace_b1,M19,W,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M2_Slot2-2_1_31694.d,20250115,Q2,C2,,DIA,ace,MBPA197,ace_b1,M2,W,18M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M20_Slot2-18_1_31735.d,20250115,Q2,C2,,DIA,ace,MBPA184,ace_b1,M20,Tert,6M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M21_Slot2-37_1_31736.d,20250115,Q2,C2,,DIA,ace,MBPA012,ace_b1,M21,Tert,6M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M24_Slot2-40_1_31740.d,20250115,Q2,C2,,DIA,ace,MBPA253,ace_b1,M24,Tert,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M25_Slot2-41_1_31741.d,20250115,Q2,C2,,DIA,ace,MBPA084,ace_b1,M25,Tert,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M26_Slot2-42_1_31742.d,20250115,Q2,C2,,DIA,ace,MBPA226,ace_b1,M26,Tert,3M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M3_Slot2-3_1_31695.d,20250115,Q2,C2,,DIA,ace,MBPA183,ace_b1,M3,W,18M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M30_Slot2-46_1_31747.d,20250115,Q2,C2,,DIA,ace,MBPA308,ace_b1,M30,Tert,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M31_Slot2-47_1_31749.d,20250115,Q2,C2,,DIA,ace,MBPA326,ace_b1,M31,Tert,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M32_Slot2-48_1_31750.d,20250115,Q2,C2,,DIA,ace,MBPA275,ace_b1,M32,Tert,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M33_Slot2-49_1_31751.d,20250115,Q2,C2,,DIA,ace,MBPA339,ace_b1,M33,W,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M35_Slot2-50_1_31752.d,20250115,Q2,C2,,DIA,ace,MBPA281,ace_b1,M35,W,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M36_Slot2-51_1_31753.d,20250115,Q2,C2,,DIA,ace,MBPA364,ace_b1,M36,W,6W,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M4_Slot2-4_1_31696.d,20250115,Q2,C2,,DIA,ace,MBPA119,ace_b1,M4,W,12M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M5_Slot2-5_1_31698.d,20250115,Q2,C2,,DIA,ace,MBPA124,ace_b1,M5,W,12M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M6_Slot2-6_1_31699.d,20250115,Q2,C2,,DIA,ace,MBPA219,ace_b1,M6,W,12M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M7_Slot2-7_1_31700.d,20250115,Q2,C2,,DIA,ace,MBPA123,ace_b1,M7,W,6M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M8_Slot2-8_1_31701.d,20250115,Q2,C2,,DIA,ace,MBPA062,ace_b1,M8,W,6M,hippocampus
+N20250115xiaoq_xiangwr_MBPA_DIA_90min_ace_hipp_M9_Slot2-9_1_31703.d,20250115,Q2,C2,,DIA,ace,MBPA128,ace_b1,M9,W,6M,hippocampus
+N20241021xiaoqi_MBPA136_b6_glb_90minDIA_Slot1-25_1_30486.d,20241021,Q1,C1,,DIA,glb,MBPA136,glb_b6,M1,W,18M,hippocampus
+N20241019xiaoqi_MBPA073_b4_glb_90minDIA_Slot1-10_1_30399.d,20241019,Q1,C1,,DIA,glb,MBPA073,glb_b4,M11,W,3M,hippocampus
+N20241005xiaoqi_MBPA021_b1_glb_90minDIA_Slot1-30_1_30215.d,20241005,Q1,C1,,DIA,glb,MBPA021,glb_b1,M17,Tert,6M,hippocampus
+N20241019xiaoqi_MBPA089_b4_glb_90minDIA_Slot1-26_1_30420.d,20241019,Q1,C1,,DIA,glb,MBPA089,glb_b4,M18,W,3M,hippocampus
+N20241112xiaoqi_MBPA252_b11_glb_90minDIA_Slot2-30_1_30792.d,20241112,Q1,C1,,DIA,glb,MBPA252,glb_b11,M19,W,3M,hippocampus
+N20241123xiaoqi_MBPA197_b9_glb_90minDIA_Slot1-14_1_30919.d,20241123,Q2,C1,,DIA,glb,MBPA197,glb_b9,M2,W,18M,hippocampus
+N20241117xiaoqi_MBPA184_b8_glb_90minDIA_Slot1-25_1_30832.d,20241117,Q2,C1,,DIA,glb,MBPA184,glb_b8,M20,Tert,6M,hippocampus
+N20241005xiaoqi_MBPA012_b1_glb_90minDIA_Slot1-21_1_30204.d,20241005,Q1,C1,,DIA,glb,MBPA012,glb_b1,M21,Tert,6M,hippocampus
+N20241112xiaoqi_MBPA253_b11_glb_90minDIA_Slot2-31_1_30793.d,20241112,Q1,C1,,DIA,glb,MBPA253,glb_b11,M24,Tert,3M,hippocampus
+N20241019xiaoqi_MBPA084_b4_glb_90minDIA_Slot1-21_1_30413.d,20241019,Q1,C1,,DIA,glb,MBPA084,glb_b4,M25,Tert,3M,hippocampus
+N20241119xiaoqi_MBPA224_b10_glb_90minDIA_Slot1-17_1_30857.d,20241119,Q2,C1,,DIA,glb,MBPA224,glb_b10,M19,W,3M,Olfactory bulb
+N20241117xiaoqi_MBPA183_b8_glb_90minDIA_Slot1-24_1_30830.d,20241117,Q2,C1,,DIA,glb,MBPA183,glb_b8,M3,W,18M,hippocampus
+N20241125xiaoqi_MBPA308_b13_glb_90minDIA_Slot2-38_1_30975.d,20241125,Q2,C1,,DIA,glb,MBPA308,glb_b13,M30,Tert,6W,hippocampus
+N20241128xiaoqi_MBPA326_b14_glb_90minDIA_Slot1-23_1_30998.d,20241128,Q2,C1,,DIA,glb,MBPA326,glb_b14,M31,Tert,6W,hippocampus
+N20241121xiaoqi_MBPA275_b12_glb_90minDIA_Slot2-29_1_30886.d,20241121,Q2,C1,,DIA,glb,MBPA275,glb_b12,M32,Tert,6W,hippocampus
+N20241129xiaoqi_MBPA339_b15_glb_90minDIA_Slot2-21_1_31018.d,20241129,Q2,C1,,DIA,glb,MBPA339,glb_b15,M33,W,6W,hippocampus
+N20241121xiaoqi_MBPA281_b12_glb_90minDIA_Slot2-35_1_30894.d,20241121,Q2,C1,,DIA,glb,MBPA281,glb_b12,M35,W,6W,hippocampus
+N20241129xiaoqi_MBPA364_b16_glb_90minDIA_Slot2-49_1_31087.d,20241129,Q2,C1,,DIA,glb,MBPA364,glb_b16,M36,W,6W,hippocampus
+N20241021xiaoqi_MBPA119_b5_glb_90minDIA_Slot2-41_1_30463.d,20241021,Q1,C1,,DIA,glb,MBPA119,glb_b5,M4,W,12M,hippocampus
+N20241021xiaoqi_MBPA124_b6_glb_90minDIA_Slot1-13_1_30471.d,20241021,Q1,C1,,DIA,glb,MBPA124,glb_b6,M5,W,12M,hippocampus
+N20241021xiaoqi_MBPA123_b6_glb_90minDIA_Slot1-12_1_30469.d,20241021,Q1,C1,,DIA,glb,MBPA123,glb_b6,M7,W,6M,hippocampus
+N20241011xiaoqi_MBPA062_b3_glb_90minDIA_Slot1-23_1_30282.d,20241011,Q1,C1,,DIA,glb,MBPA062,glb_b3,M8,W,6M,hippocampus
+N20241021xiaoqi_MBPA128_b6_glb_90minDIA_Slot1-17_1_30476.d,20241021,Q1,C1,,DIA,glb,MBPA128,glb_b6,M9,W,6M,hippocampus
+N20241101xiaoqi_MBPA136_b6_pho_90minDIA_Slot1-25_1_30624.d,20241101,Q1,C1,,DIA,pho,MBPA136,pho_b6,M1,W,18M,hippocampus
+N20241027xiaoqi_MBPA073_b4_pho_90minDIA_Slot1-10_1_30539.d,20241027,Q1,C1,,DIA,pho,MBPA073,pho_b4,M11,W,3M,hippocampus
+N20241013xiaoqi_MBPA021_b1_pho_90minDIA_Slot2-39_1_30325.d,20241013,Q1,C1,,DIA,pho,MBPA021,pho_b1,M17,Tert,6M,hippocampus
+N20241027xiaoqi_MBPA089_b4_pho_90minDIA_Slot1-26_1_30559.d,20241027,Q1,C1,,DIA,pho,MBPA089,pho_b4,M18,W,3M,hippocampus
+N20241209xiaoqi_MBPA252_b11_pho_90minDIA_Slot2-30_1_31192.d,20241209,Q2,C2,,DIA,pho,MBPA252,pho_b11,M19,W,3M,hippocampus
+N20241204xiaoqi_MBPA197_b9_pho_90minDIA_Slot2-23_1_31113.d,20241204,Q2,C2,,DIA,pho,MBPA197,pho_b9,M2,W,18M,hippocampus
+N20241202xiaoqi_MBPA184_b8_pho_90minDIA_Slot1-25_1_31070.d,20241202,Q2,C1,,DIA,pho,MBPA184,pho_b8,M20,Tert,6M,hippocampus
+N20241013xiaoqi_MBPA012_b1_pho_90minDIA_Slot2-30_1_30314.d,20241013,Q1,C1,,DIA,pho,MBPA012,pho_b1,M21,Tert,6M,hippocampus
+N20241209xiaoqi_MBPA253_b11_pho_90minDIA_Slot2-31_1_31193.d,20241209,Q2,C2,,DIA,pho,MBPA253,pho_b11,M24,Tert,3M,hippocampus
+N20241027xiaoqi_MBPA084_b4_pho_90minDIA_Slot1-21_1_30553.d,20241027,Q1,C1,,DIA,pho,MBPA084,pho_b4,M25,Tert,3M,hippocampus
+N20241208xiaoqi_MBPA226_b10_pho_90minDIA_Slot1-19_1_31150.d,20241208,Q2,C2,,DIA,pho,MBPA226,pho_b10,M26,Tert,3M,hippocampus
+N20241202xiaoqi_MBPA183_b8_pho_90minDIA_Slot1-24_1_31068.d,20241202,Q2,C1,,DIA,pho,MBPA183,pho_b8,M3,W,18M,hippocampus
+N20241217xiaoqi_MBPA308_b13_pho_90minDIA_Slot2-38_1_31271.d,20241217,Q2,C2,,DIA,pho,MBPA308,pho_b13,M30,Tert,6W,hippocampus
+N20241219xiaoqi_MBPA326_b14_pho_90minDIA_Slot1-23_1_31298.d,20241219,Q2,C2,,DIA,pho,MBPA326,pho_b14,M31,Tert,6W,hippocampus
+N20241215xiaoqi_MBPA275_b12_pho_90minDIA_Slot1-20_1_31225.d,20241215,Q2,C2,,DIA,pho,MBPA275,pho_b12,M32,Tert,6W,hippocampus
+N20241222xiaoqi_MBPA339_b15_pho_90minDIA_Slot2-21_1_31315.d,20241222,Q2,C2,,DIA,pho,MBPA339,pho_b15,M33,W,6W,hippocampus
+N20241215xiaoqi_MBPA281_b12_pho_90minDIA_Slot1-26_1_31233.d,20241215,Q2,C2,,DIA,pho,MBPA281,pho_b12,M35,W,6W,hippocampus
+N20241222xiaoqi_MBPA364_b15_pho_90minDIA_Slot2-46_1_31351.d,20241222,Q2,C2,,DIA,pho,MBPA364,pho_b15,M36,W,6W,hippocampus
+N20241030xiaoqi_MBPA119_b5_pho_90minDIA_Slot2-41_1_30598.d,20241030,Q1,C1,,DIA,pho,MBPA119,pho_b5,M4,W,12M,hippocampus
+N20241101xiaoqi_MBPA124_b6_pho_90minDIA_Slot1-13_1_30609.d,20241101,Q1,C1,,DIA,pho,MBPA124,pho_b6,M5,W,12M,hippocampus
+N20241208xiaoqi_MBPA219_b10_pho_90minDIA_Slot1-12_1_31141.d,20241208,Q2,C2,,DIA,pho,MBPA219,pho_b10,M6,W,12M,hippocampus
+N20241101xiaoqi_MBPA123_b6_pho_90minDIA_Slot1-12_1_30607.d,20241101,Q1,C1,,DIA,pho,MBPA123,pho_b6,M7,W,6M,hippocampus
+N20241017xiaoqi_MBPA062_b3_pho_90minDIA_Slot2-32_1_30381.d,20241017,Q1,C1,,DIA,pho,MBPA062,pho_b3,M8,W,6M,hippocampus
+N20241101xiaoqi_MBPA128_b6_pho_90minDIA_Slot1-17_1_30614.d,20241101,Q1,C1,,DIA,pho,MBPA128,pho_b6,M9,W,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M1_Slot2-1_1_31580.d,20250108,Q2,C2,,DIA,ubi,MBPA136,ubi_b2,M1,W,18M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M11_Slot2-11_1_31592.d,20250108,Q2,C2,,DIA,ubi,MBPA073,ubi_b2,M11,W,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M17_Slot2-15_1_31597.d,20250108,Q2,C2,,DIA,ubi,MBPA021,ubi_b2,M17,Tert,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M18_Slot2-16_1_31598.d,20250108,Q2,C2,,DIA,ubi,MBPA089,ubi_b2,M18,W,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M19_Slot2-17_1_31600.d,20250108,Q2,C2,,DIA,ubi,MBPA252,ubi_b2,M19,W,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M2_Slot2-2_1_31581.d,20250108,Q2,C2,,DIA,ubi,MBPA197,ubi_b2,M2,W,18M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M20_Slot2-18_1_31601.d,20250108,Q2,C2,,DIA,ubi,MBPA184,ubi_b2,M20,Tert,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M21_Slot2-37_1_31602.d,20250108,Q2,C2,,DIA,ubi,MBPA012,ubi_b2,M21,Tert,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M24_Slot2-40_1_31606.d,20250108,Q2,C2,,DIA,ubi,MBPA253,ubi_b2,M24,Tert,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M25_Slot2-41_1_31607.d,20250108,Q2,C2,,DIA,ubi,MBPA084,ubi_b2,M25,Tert,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M26_Slot2-42_1_31608.d,20250108,Q2,C2,,DIA,ubi,MBPA226,ubi_b2,M26,Tert,3M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M3_Slot2-3_1_31582.d,20250108,Q2,C2,,DIA,ubi,MBPA183,ubi_b2,M3,W,18M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M30_Slot2-46_1_31613.d,20250108,Q2,C2,,DIA,ubi,MBPA308,ubi_b2,M30,Tert,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M31_Slot2-47_1_31618.d,20250108,Q2,C2,,DIA,ubi,MBPA326,ubi_b2,M31,Tert,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M32_Slot2-48_1_31619.d,20250108,Q2,C2,,DIA,ubi,MBPA275,ubi_b2,M32,Tert,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M33_Slot2-49_1_31620.d,20250108,Q2,C2,,DIA,ubi,MBPA339,ubi_b2,M33,W,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M35_Slot2-52_1_31621.d,20250108,Q2,C2,,DIA,ubi,MBPA281,ubi_b2,M35,W,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M36_Slot2-53_1_31622.d,20250108,Q2,C2,,DIA,ubi,MBPA364,ubi_b2,M36,W,6W,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M4_Slot2-4_1_31583.d,20250108,Q2,C2,,DIA,ubi,MBPA119,ubi_b2,M4,W,12M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M5_Slot2-5_1_31585.d,20250108,Q2,C2,,DIA,ubi,MBPA124,ubi_b2,M5,W,12M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M6_Slot2-6_1_31586.d,20250108,Q2,C2,,DIA,ubi,MBPA219,ubi_b2,M6,W,12M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M7_Slot2-7_1_31587.d,20250108,Q2,C2,,DIA,ubi,MBPA123,ubi_b2,M7,W,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M8_Slot2-8_1_31588.d,20250108,Q2,C2,,DIA,ubi,MBPA062,ubi_b2,M8,W,6M,hippocampus
+N20250108xiaoq_xiangwr_MBPA_DIA_90min_ubi_hipp_M9_Slot2-9_1_31590.d,20250108,Q2,C2,,DIA,ubi,MBPA128,ubi_b2,M9,W,6M,hippocampus
+N20241024xiaoqi_MBPA149_b7_glb_90minDIA_Slot2-23_1_30507.d,20241024,Q1,C1,,DIA,glb,MBPA149,glb_b7,M1,W,18M,Hypothalamus
+N20241112xiaoqi_MBPA244_b11_glb_90minDIA_Slot2-22_1_30782.d,20241112,Q1,C1,,DIA,glb,MBPA244,glb_b11,M11,W,3M,Hypothalamus
+N20241119xiaoqi_MBPA226_b10_glb_90minDIA_Slot1-19_1_30859.d,20241119,Q2,C1,,DIA,glb,MBPA226,glb_b10,M26,Tert,3M,hippocampus
+N20241005xiaoqi_MBPA018_b1_glb_90minDIA_Slot1-27_1_30211.d,20241005,Q1,C1,,DIA,glb,MBPA018,glb_b1,M17,Tert,6M,Hypothalamus
+N20241123xiaoqi_MBPA213_b9_glb_90minDIA_Slot1-30_1_30939.d,20241123,Q2,C1,,DIA,glb,MBPA213,glb_b9,M18,W,3M,Hypothalamus
+N20241005xiaoqi_MBPA034_glb_b2_90minDIA_Slot2-28_1_30237.d,20241005,Q1,C1,,DIA,glb,MBPA034,glb_b2,M19,W,3M,Hypothalamus
+N20241021xiaoqi_MBPA139_b6_glb_90minDIA_Slot1-28_1_30489.d,20241021,Q1,C1,,DIA,glb,MBPA139,glb_b6,M2,W,18M,Hypothalamus
+N20241125xiaoqi_MBPA305_b13_glb_90minDIA_Slot2-35_1_30971.d,20241125,Q2,C1,,DIA,glb,MBPA305,glb_b13,M20,Tert,6M,Hypothalamus
+N20241019xiaoqi_MBPA078_b4_glb_90minDIA_Slot1-15_1_30405.d,20241019,Q1,C1,,DIA,glb,MBPA078,glb_b4,M21,Tert,6M,Hypothalamus
+N20241112xiaoqi_MBPA243_b11_glb_90minDIA_Slot2-21_1_30780.d,20241112,Q1,C1,,DIA,glb,MBPA243,glb_b11,M24,Tert,3M,Hypothalamus
+N20241024xiaoqi_MBPA162_b7_glb_90minDIA_Slot2-36_1_30523.d,20241024,Q1,C1,,DIA,glb,MBPA162,glb_b7,M25,Tert,3M,Hypothalamus
+N20241005xiaoqi_MBPA042_glb_b2_90minDIA_Slot2-36_1_30247.d,20241005,Q1,C1,,DIA,glb,MBPA042,glb_b2,M26,Tert,3M,Hypothalamus
+N20241021xiaoqi_MBPA103_b5_glb_90minDIA_Slot2-25_1_30442.d,20241021,Q1,C1,,DIA,glb,MBPA103,glb_b5,M3,W,18M,Hypothalamus
+N20241129xiaoqi_MBPA355_b15_glb_90minDIA_Slot2-37_1_31038.d,20241129,Q2,C1,,DIA,glb,MBPA355,glb_b15,M30,Tert,6W,Hypothalamus
+N20241129xiaoqi_MBPA345_b15_glb_90minDIA_Slot2-27_1_31026.d,20241129,Q2,C1,,DIA,glb,MBPA345,glb_b15,M31,Tert,6W,Hypothalamus
+N20241128xiaoqi_MBPA322_b14_glb_90minDIA_Slot1-19_1_30993.d,20241128,Q2,C1,,DIA,glb,MBPA322,glb_b14,M32,Tert,6W,Hypothalamus
+N20241121xiaoqi_MBPA272_b12_glb_90minDIA_Slot2-26_1_30883.d,20241121,Q2,C1,,DIA,glb,MBPA272,glb_b12,M33,W,6W,Hypothalamus
+N20241128xiaoqi_MBPA314_b14_glb_90minDIA_Slot1-11_1_30983.d,20241128,Q2,C1,,DIA,glb,MBPA314,glb_b14,M35,W,6W,Hypothalamus
+N20241121xiaoqi_MBPA282_b12_glb_90minDIA_Slot2-36_1_30895.d,20241121,Q2,C1,,DIA,glb,MBPA282,glb_b12,M36,W,6W,Hypothalamus
+N20241119xiaoqi_MBPA227_b10_glb_90minDIA_Slot1-20_1_30860.d,20241119,Q2,C1,,DIA,glb,MBPA227,glb_b10,M20,Tert,6M,Pons
+N20241119xiaoqi_MBPA228_b10_glb_90minDIA_Slot1-21_1_30862.d,20241119,Q2,C1,,DIA,glb,MBPA228,glb_b10,M8,W,6M,Hypothalamus
+N20241117xiaoqi_MBPA192_b8_glb_90minDIA_Slot1-33_1_30841.d,20241117,Q2,C1,,DIA,glb,MBPA192,glb_b8,M5,W,12M,Hypothalamus
+N20241005xiaoqi_MBPA014_b1_glb_90minDIA_Slot1-23_1_30206.d,20241005,Q1,C1,,DIA,glb,MBPA014,glb_b1,M6,W,12M,Hypothalamus
+N20241117xiaoqi_MBPA170_b8_glb_90minDIA_Slot1-11_1_30813.d,20241117,Q2,C1,,DIA,glb,MBPA170,glb_b8,M7,W,6M,Hypothalamus
+N20241119xiaoqi_MBPA229_b10_glb_90minDIA_Slot1-22_1_30863.d,20241119,Q2,C1,,DIA,glb,MBPA229,glb_b10,M6,W,12M,Pons
+N20241005xiaoqi_MBPA048_glb_b2_90minDIA_Slot2-42_1_30254.d,20241005,Q1,C1,,DIA,glb,MBPA048,glb_b2,M9,W,6M,Hypothalamus
+N20241104xiaoqi_MBPA149_b7_pho_90minDIA_Slot2-23_1_30648.d,20241104,Q1,C1,,DIA,pho,MBPA149,pho_b7,M1,W,18M,Hypothalamus
+N20241209xiaoqi_MBPA244_b11_pho_90minDIA_Slot2-22_1_31177.d,20241209,Q2,C2,,DIA,pho,MBPA244,pho_b11,M11,W,3M,Hypothalamus
+N20241013xiaoqi_MBPA018_b1_pho_90minDIA_Slot2-36_1_30321.d,20241013,Q1,C1,,DIA,pho,MBPA018,pho_b1,M17,Tert,6M,Hypothalamus
+N20241204xiaoqi_MBPA213_b9_pho_90minDIA_Slot2-39_1_31133.d,20241204,Q2,C2,,DIA,pho,MBPA213,pho_b9,M18,W,3M,Hypothalamus
+N20241015xiaoqi_MBPA034_b2_pho_90minDIA_Slot1-19_1_30345.d,20241015,Q1,C1,,DIA,pho,MBPA034,pho_b2,M19,W,3M,Hypothalamus
+N20241101xiaoqi_MBPA139_b6_pho_90minDIA_Slot1-28_1_30627.d,20241101,Q1,C1,,DIA,pho,MBPA139,pho_b6,M2,W,18M,Hypothalamus
+N20241217xiaoqi_MBPA305_b13_pho_90minDIA_Slot2-35_1_31267.d,20241217,Q2,C2,,DIA,pho,MBPA305,pho_b13,M20,Tert,6M,Hypothalamus
+N20241027xiaoqi_MBPA078_b4_pho_90minDIA_Slot1-15_1_30545.d,20241027,Q1,C1,,DIA,pho,MBPA078,pho_b4,M21,Tert,6M,Hypothalamus
+N20241209xiaoqi_MBPA243_b11_pho_90minDIA_Slot2-21_1_31175.d,20241209,Q2,C2,,DIA,pho,MBPA243,pho_b11,M24,Tert,3M,Hypothalamus
+N20241104xiaoqi_MBPA162_b7_pho_90minDIA_Slot2-36_1_30664.d,20241104,Q1,C1,,DIA,pho,MBPA162,pho_b7,M25,Tert,3M,Hypothalamus
+N20241015xiaoqi_MBPA042_b2_pho_90minDIA_Slot1-27_1_30355.d,20241015,Q1,C1,,DIA,pho,MBPA042,pho_b2,M26,Tert,3M,Hypothalamus
+N20241030xiaoqi_MBPA103_b5_pho_90minDIA_Slot2-25_1_30578.d,20241030,Q1,C1,,DIA,pho,MBPA103,pho_b5,M3,W,18M,Hypothalamus
+N20241222xiaoqi_MBPA355_b15_pho_90minDIA_Slot2-37_1_31340.d,20241222,Q2,C2,,DIA,pho,MBPA355,pho_b15,M30,Tert,6W,Hypothalamus
+N20241222xiaoqi_MBPA345_b15_pho_90minDIA_Slot2-27_1_31323.d,20241222,Q2,C2,,DIA,pho,MBPA345,pho_b15,M31,Tert,6W,Hypothalamus
+N20241219xiaoqi_MBPA322_b14_pho_90minDIA_Slot1-19_1_31293.d,20241219,Q2,C2,,DIA,pho,MBPA322,pho_b14,M32,Tert,6W,Hypothalamus
+N20241215xiaoqi_MBPA272_b12_pho_90minDIA_Slot1-17_1_31222.d,20241215,Q2,C2,,DIA,pho,MBPA272,pho_b12,M33,W,6W,Hypothalamus
+N20241219xiaoqi_MBPA314_b14_pho_90minDIA_Slot1-11_1_31279.d,20241219,Q2,C2,,DIA,pho,MBPA314,pho_b14,M35,W,6W,Hypothalamus
+N20241215xiaoqi_MBPA282_b12_pho_90minDIA_Slot1-27_1_31234.d,20241215,Q2,C2,,DIA,pho,MBPA282,pho_b12,M36,W,6W,Hypothalamus
+N20241208xiaoqi_MBPA232_b10_pho_90minDIA_Slot1-25_1_31158.d,20241208,Q2,C2,,DIA,pho,MBPA232,pho_b10,M4,W,12M,Hypothalamus
+N20241202xiaoqi_MBPA192_b8_pho_90minDIA_Slot1-33_1_31083.d,20241202,Q2,C1,,DIA,pho,MBPA192,pho_b8,M5,W,12M,Hypothalamus
+N20241013xiaoqi_MBPA014_b1_pho_90minDIA_Slot2-32_1_30316.d,20241013,Q1,C1,,DIA,pho,MBPA014,pho_b1,M6,W,12M,Hypothalamus
+N20241202xiaoqi_MBPA170_b8_pho_90minDIA_Slot1-11_1_31052.d,20241202,Q2,C1,,DIA,pho,MBPA170,pho_b8,M7,W,6M,Hypothalamus
+N20241208xiaoqi_MBPA228_b10_pho_90minDIA_Slot1-21_1_31153.d,20241208,Q2,C2,,DIA,pho,MBPA228,pho_b10,M8,W,6M,Hypothalamus
+N20241015xiaoqi_MBPA048_b2_pho_90minDIA_Slot1-33_1_30362.d,20241015,Q1,C1,,DIA,pho,MBPA048,pho_b2,M9,W,6M,Hypothalamus
+N20241117xiaoqi_MBPA188_b8_glb_90minDIA_Slot1-29_1_30837.d,20241117,Q2,C1,,DIA,glb,MBPA188,glb_b8,M1,W,18M,Motor cortex
+N20241005xiaoqi_MBPA011_b1_glb_90minDIA_Slot1-20_1_30202.d,20241005,Q1,C1,,DIA,glb,MBPA011,glb_b1,M11,W,3M,Motor cortex
+N20241005xiaoqi_MBPA017_b1_glb_90minDIA_Slot1-26_1_30210.d,20241005,Q1,C1,,DIA,glb,MBPA017,glb_b1,M17,Tert,6M,Motor cortex
+N20241005xiaoqi_MBPA019_b1_glb_90minDIA_Slot1-28_1_30212.d,20241005,Q1,C1,,DIA,glb,MBPA019,glb_b1,M18,W,3M,Motor cortex
+N20241112xiaoqi_MBPA246_b11_glb_90minDIA_Slot2-24_1_30784.d,20241112,Q1,C1,,DIA,glb,MBPA246,glb_b11,M19,W,3M,Motor cortex
+N20241011xiaoqi_MBPA068_b3_glb_90minDIA_Slot1-29_1_30290.d,20241011,Q1,C1,,DIA,glb,MBPA068,glb_b3,M2,W,18M,Motor cortex
+N20241112xiaoqi_MBPA250_b11_glb_90minDIA_Slot2-28_1_30789.d,20241112,Q1,C1,,DIA,glb,MBPA250,glb_b11,M20,Tert,6M,Motor cortex
+N20241024xiaoqi_MBPA164_b7_glb_90minDIA_Slot2-38_1_30526.d,20241024,Q1,C1,,DIA,glb,MBPA164,glb_b7,M21,Tert,6M,Motor cortex
+N20241005xiaoqi_MBPA024_b1_glb_90minDIA_Slot1-33_1_30218.d,20241005,Q1,C1,,DIA,glb,MBPA024,glb_b1,M24,Tert,3M,Motor cortex
+N20241112xiaoqi_MBPA259_b11_glb_90minDIA_Slot2-37_1_30800.d,20241112,Q1,C1,,DIA,glb,MBPA259,glb_b11,M26,Tert,3M,Motor cortex
+N20241117xiaoqi_MBPA191_b8_glb_90minDIA_Slot1-32_1_30840.d,20241117,Q2,C1,,DIA,glb,MBPA191,glb_b8,M3,W,18M,Motor cortex
+N20241121xiaoqi_MBPA284_b12_glb_90minDIA_Slot2-38_1_30898.d,20241121,Q2,C1,,DIA,glb,MBPA284,glb_b12,M30,Tert,6W,Motor cortex
+N20241121xiaoqi_MBPA287_b12_glb_90minDIA_Slot2-41_1_30901.d,20241121,Q2,C1,,DIA,glb,MBPA287,glb_b12,M31,Tert,6W,Motor cortex
+N20241129xiaoqi_MBPA350_b15_glb_90minDIA_Slot2-32_1_31032.d,20241129,Q2,C1,,DIA,glb,MBPA350,glb_b15,M32,Tert,6W,Motor cortex
+N20241128xiaoqi_MBPA317_b14_glb_90minDIA_Slot1-14_1_30987.d,20241128,Q2,C1,,DIA,glb,MBPA317,glb_b14,M33,W,6W,Motor cortex
+N20241125xiaoqi_MBPA309_b13_glb_90minDIA_Slot2-39_1_30976.d,20241125,Q2,C1,,DIA,glb,MBPA309,glb_b13,M35,W,6W,Motor cortex
+N20241128xiaoqi_MBPA319_b14_glb_90minDIA_Slot1-16_1_30989.d,20241128,Q2,C1,,DIA,glb,MBPA319,glb_b14,M36,W,6W,Motor cortex
+N20241005xiaoqi_MBPA038_glb_b2_90minDIA_Slot2-32_1_30242.d,20241005,Q1,C1,,DIA,glb,MBPA038,glb_b2,M4,W,12M,Motor cortex
+N20241123xiaoqi_MBPA211_b9_glb_90minDIA_Slot1-28_1_30936.d,20241123,Q2,C1,,DIA,glb,MBPA211,glb_b9,M5,W,12M,Motor cortex
+N20241123xiaoqi_MBPA194_b9_glb_90minDIA_Slot1-11_1_30911.d,20241123,Q2,C1,,DIA,glb,MBPA194,glb_b9,M6,W,12M,Motor cortex
+N20241011xiaoqi_MBPA072_b3_glb_90minDIA_Slot1-33_1_30294.d,20241011,Q1,C1,,DIA,glb,MBPA072,glb_b3,M7,W,6M,Motor cortex
+N20241019xiaoqi_MBPA074_b4_glb_90minDIA_Slot1-11_1_30400.d,20241019,Q1,C1,,DIA,glb,MBPA074,glb_b4,M8,W,6M,Motor cortex
+N20241019xiaoqi_MBPA079_b4_glb_90minDIA_Slot1-16_1_30406.d,20241019,Q1,C1,,DIA,glb,MBPA079,glb_b4,M9,W,6M,Motor cortex
+N20241202xiaoqi_MBPA188_b8_pho_90minDIA_Slot1-29_1_31078.d,20241202,Q2,C1,,DIA,pho,MBPA188,pho_b8,M1,W,18M,Motor cortex
+N20241013xiaoqi_MBPA011_b1_pho_90minDIA_Slot2-29_1_30312.d,20241013,Q1,C1,,DIA,pho,MBPA011,pho_b1,M11,W,3M,Motor cortex
+N20241013xiaoqi_MBPA017_b1_pho_90minDIA_Slot2-35_1_30320.d,20241013,Q1,C1,,DIA,pho,MBPA017,pho_b1,M17,Tert,6M,Motor cortex
+N20241013xiaoqi_MBPA019_b1_pho_90minDIA_Slot2-37_1_30322.d,20241013,Q1,C1,,DIA,pho,MBPA019,pho_b1,M18,W,3M,Motor cortex
+N20241209xiaoqi_MBPA246_b11_pho_90minDIA_Slot2-24_1_31179.d,20241209,Q2,C2,,DIA,pho,MBPA246,pho_b11,M19,W,3M,Motor cortex
+N20241017xiaoqi_MBPA068_b3_pho_90minDIA_Slot2-38_1_30389.d,20241017,Q1,C1,,DIA,pho,MBPA068,pho_b3,M2,W,18M,Motor cortex
+N20241209xiaoqi_MBPA250_b11_pho_90minDIA_Slot2-28_1_31189.d,20241209,Q2,C2,,DIA,pho,MBPA250,pho_b11,M20,Tert,6M,Motor cortex
+N20241104xiaoqi_MBPA164_b7_pho_90minDIA_Slot2-38_1_30667.d,20241104,Q1,C1,,DIA,pho,MBPA164,pho_b7,M21,Tert,6M,Motor cortex
+N20241013xiaoqi_MBPA024_b1_pho_90minDIA_Slot2-42_1_30328.d,20241013,Q1,C1,,DIA,pho,MBPA024,pho_b1,M24,Tert,3M,Motor cortex
+N20241208xiaoqi_MBPA238_b10_pho_90minDIA_Slot1-31_1_31168.d,20241208,Q2,C2,,DIA,pho,MBPA238,pho_b10,M25,Tert,3M,Motor cortex
+N20241209xiaoqi_MBPA259_b11_pho_90minDIA_Slot2-37_1_31200.d,20241209,Q2,C2,,DIA,pho,MBPA259,pho_b11,M26,Tert,3M,Motor cortex
+N20241202xiaoqi_MBPA191_b8_pho_90minDIA_Slot1-32_1_31082.d,20241202,Q2,C1,,DIA,pho,MBPA191,pho_b8,M3,W,18M,Motor cortex
+N20241215xiaoqi_MBPA284_b12_pho_90minDIA_Slot1-29_1_31237.d,20241215,Q2,C2,,DIA,pho,MBPA284,pho_b12,M30,Tert,6W,Motor cortex
+N20241215xiaoqi_MBPA287_b12_pho_90minDIA_Slot1-32_1_31240.d,20241215,Q2,C2,,DIA,pho,MBPA287,pho_b12,M31,Tert,6W,Motor cortex
+N20241222xiaoqi_MBPA350_b15_pho_90minDIA_Slot2-32_1_31334.d,20241222,Q2,C2,,DIA,pho,MBPA350,pho_b15,M32,Tert,6W,Motor cortex
+N20241219xiaoqi_MBPA317_b14_pho_90minDIA_Slot1-14_1_31287.d,20241219,Q2,C2,,DIA,pho,MBPA317,pho_b14,M33,W,6W,Motor cortex
+N20241217xiaoqi_MBPA309_b13_pho_90minDIA_Slot2-39_1_31272.d,20241217,Q2,C2,,DIA,pho,MBPA309,pho_b13,M35,W,6W,Motor cortex
+N20241219xiaoqi_MBPA319_b14_pho_90minDIA_Slot1-16_1_31289.d,20241219,Q2,C2,,DIA,pho,MBPA319,pho_b14,M36,W,6W,Motor cortex
+N20241015xiaoqi_MBPA038_b2_pho_90minDIA_Slot1-23_1_30350.d,20241015,Q1,C1,,DIA,pho,MBPA038,pho_b2,M4,W,12M,Motor cortex
+N20241204xiaoqi_MBPA211_b9_pho_90minDIA_Slot2-37_1_31130.d,20241204,Q2,C2,,DIA,pho,MBPA211,pho_b9,M5,W,12M,Motor cortex
+N20241204xiaoqi_MBPA194_b9_pho_90minDIA_Slot2-20_1_31109.d,20241204,Q2,C2,,DIA,pho,MBPA194,pho_b9,M6,W,12M,Motor cortex
+N20241017xiaoqi_MBPA072_b3_pho_90minDIA_Slot2-42_1_30393.d,20241017,Q1,C1,,DIA,pho,MBPA072,pho_b3,M7,W,6M,Motor cortex
+N20241027xiaoqi_MBPA074_b4_pho_90minDIA_Slot1-11_1_30540.d,20241027,Q1,C1,,DIA,pho,MBPA074,pho_b4,M8,W,6M,Motor cortex
+N20241027xiaoqi_MBPA079_b4_pho_90minDIA_Slot1-16_1_30546.d,20241027,Q1,C1,,DIA,pho,MBPA079,pho_b4,M9,W,6M,Motor cortex
+N20241019xiaoqi_MBPA091_b4_glb_90minDIA_Slot1-28_1_30423.d,20241019,Q1,C1,,DIA,glb,MBPA091,glb_b4,M1,W,18M,Olfactory bulb
+N20241024xiaoqi_MBPA157_b7_glb_90minDIA_Slot2-31_1_30517.d,20241024,Q1,C1,,DIA,glb,MBPA157,glb_b7,M11,W,3M,Olfactory bulb
+N20241123xiaoqi_MBPA196_b9_glb_90minDIA_Slot1-13_1_30918.d,20241123,Q2,C1,,DIA,glb,MBPA196,glb_b9,M17,Tert,6M,Olfactory bulb
+N20241021xiaoqi_MBPA137_b6_glb_90minDIA_Slot1-26_1_30487.d,20241021,Q1,C1,,DIA,glb,MBPA137,glb_b6,M18,W,3M,Olfactory bulb
+N20241119xiaoqi_MBPA230_b10_glb_90minDIA_Slot1-23_1_30864.d,20241119,Q2,C1,,DIA,glb,MBPA230,glb_b10,M21,Tert,6M,Thalamus
+N20241123xiaoqi_MBPA198_b9_glb_90minDIA_Slot1-15_1_30920.d,20241123,Q2,C1,,DIA,glb,MBPA198,glb_b9,M2,W,18M,Olfactory bulb
+N20241117xiaoqi_MBPA171_b8_glb_90minDIA_Slot1-12_1_30814.d,20241117,Q2,C1,,DIA,glb,MBPA171,glb_b8,M20,Tert,6M,Olfactory bulb
+N20241019xiaoqi_MBPA093_b4_glb_90minDIA_Slot1-30_1_30425.d,20241019,Q1,C1,,DIA,glb,MBPA093,glb_b4,M21,Tert,6M,Olfactory bulb
+N20241011xiaoqi_MBPA066_b3_glb_90minDIA_Slot1-27_1_30287.d,20241011,Q1,C1,,DIA,glb,MBPA066,glb_b3,M24,Tert,3M,Olfactory bulb
+N20241119xiaoqi_MBPA231_b10_glb_90minDIA_Slot1-24_1_30865.d,20241119,Q2,C1,,DIA,glb,MBPA231,glb_b10,M20,Tert,6M,medulla
+N20241005xiaoqi_MBPA035_glb_b2_90minDIA_Slot2-29_1_30238.d,20241005,Q1,C1,,DIA,glb,MBPA035,glb_b2,M26,Tert,3M,Olfactory bulb
+N20241005xiaoqi_MBPA007_b1_glb_90minDIA_Slot1-16_1_30197.d,20241005,Q1,C1,,DIA,glb,MBPA007,glb_b1,M3,W,18M,Olfactory bulb
+N20241125xiaoqi_MBPA299_b13_glb_90minDIA_Slot2-29_1_30960.d,20241125,Q2,C1,,DIA,glb,MBPA299,glb_b13,M30,Tert,6W,Olfactory bulb
+N20241121xiaoqi_MBPA271_b12_glb_90minDIA_Slot2-25_1_30881.d,20241121,Q2,C1,,DIA,glb,MBPA271,glb_b12,M31,Tert,6W,Olfactory bulb
+N20241128xiaoqi_MBPA332_b14_glb_90minDIA_Slot1-29_1_31006.d,20241128,Q2,C1,,DIA,glb,MBPA332,glb_b14,M32,Tert,6W,Olfactory bulb
+N20241129xiaoqi_MBPA337_b15_glb_90minDIA_Slot2-19_1_31016.d,20241129,Q2,C1,,DIA,glb,MBPA337,glb_b15,M33,W,6W,Olfactory bulb
+N20241128xiaoqi_MBPA333_b14_glb_90minDIA_Slot1-30_1_31007.d,20241128,Q2,C1,,DIA,glb,MBPA333,glb_b14,M35,W,6W,Olfactory bulb
+N20241121xiaoqi_MBPA270_b12_glb_90minDIA_Slot2-24_1_30880.d,20241121,Q2,C1,,DIA,glb,MBPA270,glb_b12,M36,W,6W,Olfactory bulb
+N20241019xiaoqi_MBPA096_b4_glb_90minDIA_Slot1-33_1_30429.d,20241019,Q1,C1,,DIA,glb,MBPA096,glb_b4,M4,W,12M,Olfactory bulb
+N20241005xiaoqi_MBPA045_glb_b2_90minDIA_Slot2-39_1_30251.d,20241005,Q1,C1,,DIA,glb,MBPA045,glb_b2,M6,W,12M,Olfactory bulb
+N20241112xiaoqi_MBPA251_b11_glb_90minDIA_Slot2-29_1_30790.d,20241112,Q1,C1,,DIA,glb,MBPA251,glb_b11,M7,W,6M,Olfactory bulb
+N20241005xiaoqi_MBPA005_b1_glb_90minDIA_Slot1-14_1_30195.d,20241005,Q1,C1,,DIA,glb,MBPA005,glb_b1,M8,W,6M,Olfactory bulb
+N20241005xiaoqi_MBPA015_b1_glb_90minDIA_Slot1-24_1_30207.d,20241005,Q1,C1,,DIA,glb,MBPA015,glb_b1,M9,W,6M,Olfactory bulb
+N20241027xiaoqi_MBPA091_b4_pho_90minDIA_Slot1-28_1_30561.d,20241027,Q1,C1,,DIA,pho,MBPA091,pho_b4,M1,W,18M,Olfactory bulb
+N20241104xiaoqi_MBPA157_b7_pho_90minDIA_Slot2-31_1_30658.d,20241104,Q1,C1,,DIA,pho,MBPA157,pho_b7,M11,W,3M,Olfactory bulb
+N20241204xiaoqi_MBPA196_b9_pho_90minDIA_Slot2-22_1_31112.d,20241204,Q2,C2,,DIA,pho,MBPA196,pho_b9,M17,Tert,6M,Olfactory bulb
+N20241101xiaoqi_MBPA137_b6_pho_90minDIA_Slot1-26_1_30625.d,20241101,Q1,C1,,DIA,pho,MBPA137,pho_b6,M18,W,3M,Olfactory bulb
+N20241208xiaoqi_MBPA224_b10_pho_90minDIA_Slot1-17_1_31148.d,20241208,Q2,C2,,DIA,pho,MBPA224,pho_b10,M19,W,3M,Olfactory bulb
+N20241204xiaoqi_MBPA198_b9_pho_90minDIA_Slot2-24_1_31114.d,20241204,Q2,C2,,DIA,pho,MBPA198,pho_b9,M2,W,18M,Olfactory bulb
+N20241202xiaoqi_MBPA171_b8_pho_90minDIA_Slot1-12_1_31053.d,20241202,Q2,C1,,DIA,pho,MBPA171,pho_b8,M20,Tert,6M,Olfactory bulb
+N20241027xiaoqi_MBPA093_b4_pho_90minDIA_Slot1-30_1_30564.d,20241027,Q1,C1,,DIA,pho,MBPA093,pho_b4,M21,Tert,6M,Olfactory bulb
+N20241017xiaoqi_MBPA066_b3_pho_90minDIA_Slot2-36_1_30386.d,20241017,Q1,C1,,DIA,pho,MBPA066,pho_b3,M24,Tert,3M,Olfactory bulb
+N20241208xiaoqi_MBPA217_b10_pho_90minDIA_Slot1-10_1_31139.d,20241208,Q2,C2,,DIA,pho,MBPA217,pho_b10,M25,Tert,3M,Olfactory bulb
+N20241015xiaoqi_MBPA035_b2_pho_90minDIA_Slot1-20_1_30346.d,20241015,Q1,C1,,DIA,pho,MBPA035,pho_b2,M26,Tert,3M,Olfactory bulb
+N20241013xiaoqi_MBPA007_b1_pho_90minDIA_Slot2-25_1_30307.d,20241013,Q1,C1,,DIA,pho,MBPA007,pho_b1,M3,W,18M,Olfactory bulb
+N20241217xiaoqi_MBPA299_b13_pho_90minDIA_Slot2-29_1_31259.d,20241217,Q2,C2,,DIA,pho,MBPA299,pho_b13,M30,Tert,6W,Olfactory bulb
+N20241215xiaoqi_MBPA271_b12_pho_90minDIA_Slot1-16_1_31220.d,20241215,Q2,C2,,DIA,pho,MBPA271,pho_b12,M31,Tert,6W,Olfactory bulb
+N20241219xiaoqi_MBPA332_b14_pho_90minDIA_Slot1-29_1_31306.d,20241219,Q2,C2,,DIA,pho,MBPA332,pho_b14,M32,Tert,6W,Olfactory bulb
+N20241222xiaoqi_MBPA337_b15_pho_90minDIA_Slot2-19_1_31313.d,20241222,Q2,C2,,DIA,pho,MBPA337,pho_b15,M33,W,6W,Olfactory bulb
+N20241219xiaoqi_MBPA333_b14_pho_90minDIA_Slot1-30_1_31307.d,20241219,Q2,C2,,DIA,pho,MBPA333,pho_b14,M35,W,6W,Olfactory bulb
+N20241215xiaoqi_MBPA270_b12_pho_90minDIA_Slot1-15_1_31219.d,20241215,Q2,C2,,DIA,pho,MBPA270,pho_b12,M36,W,6W,Olfactory bulb
+N20241027xiaoqi_MBPA096_b4_pho_90minDIA_Slot1-33_1_30567.d,20241027,Q1,C1,,DIA,pho,MBPA096,pho_b4,M4,W,12M,Olfactory bulb
+N20241208xiaoqi_MBPA239_b10_pho_90minDIA_Slot1-32_1_31169.d,20241208,Q2,C2,,DIA,pho,MBPA239,pho_b10,M5,W,12M,Olfactory bulb
+N20241015xiaoqi_MBPA045_b2_pho_90minDIA_Slot1-30_1_30359.d,20241015,Q1,C1,,DIA,pho,MBPA045,pho_b2,M6,W,12M,Olfactory bulb
+N20241209xiaoqi_MBPA251_b11_pho_90minDIA_Slot2-29_1_31190.d,20241209,Q2,C2,,DIA,pho,MBPA251,pho_b11,M7,W,6M,Olfactory bulb
+N20241013xiaoqi_MBPA005_b1_pho_90minDIA_Slot2-23_1_30305.d,20241013,Q1,C1,,DIA,pho,MBPA005,pho_b1,M8,W,6M,Olfactory bulb
+N20241013xiaoqi_MBPA015_b1_pho_90minDIA_Slot2-33_1_30317.d,20241013,Q1,C1,,DIA,pho,MBPA015,pho_b1,M9,W,6M,Olfactory bulb
+N20241005xiaoqi_MBPA037_glb_b2_90minDIA_Slot2-31_1_30241.d,20241005,Q1,C1,,DIA,glb,MBPA037,glb_b2,M1,W,18M,PFC
+N20241005xiaoqi_MBPA047_glb_b2_90minDIA_Slot2-41_1_30253.d,20241005,Q1,C1,,DIA,glb,MBPA047,glb_b2,M11,W,3M,PFC
+N20241011xiaoqi_MBPA055_b3_glb_90minDIA_Slot1-16_1_30273.d,20241011,Q1,C1,,DIA,glb,MBPA055,glb_b3,M17,Tert,6M,PFC
+N20241021xiaoqi_MBPA141_b6_glb_90minDIA_Slot1-30_1_30492.d,20241021,Q1,C1,,DIA,glb,MBPA141,glb_b6,M18,W,3M,PFC
+N20241024xiaoqi_MBPA167_b7_glb_90minDIA_Slot2-41_1_30529.d,20241024,Q1,C1,,DIA,glb,MBPA167,glb_b7,M19,W,3M,PFC
+N20241011xiaoqi_MBPA070_b3_glb_90minDIA_Slot1-31_1_30292.d,20241011,Q1,C1,,DIA,glb,MBPA070,glb_b3,M20,Tert,6M,PFC
+N20241005xiaoqi_MBPA013_b1_glb_90minDIA_Slot1-22_1_30205.d,20241005,Q1,C1,,DIA,glb,MBPA013,glb_b1,M21,Tert,6M,PFC
+N20241021xiaoqi_MBPA118_b5_glb_90minDIA_Slot2-40_1_30462.d,20241021,Q1,C1,,DIA,glb,MBPA118,glb_b5,M24,Tert,3M,PFC
+N20241112xiaoqi_MBPA263_b11_glb_90minDIA_Slot2-41_1_30805.d,20241112,Q1,C1,,DIA,glb,MBPA263,glb_b11,M25,Tert,3M,PFC
+N20241005xiaoqi_MBPA008_b1_glb_90minDIA_Slot1-17_1_30199.d,20241005,Q1,C1,,DIA,glb,MBPA008,glb_b1,M26,Tert,3M,PFC
+N20241112xiaoqi_MBPA258_b11_glb_90minDIA_Slot2-36_1_30799.d,20241112,Q1,C1,,DIA,glb,MBPA258,glb_b11,M3,W,18M,PFC
+N20241121xiaoqi_MBPA276_b12_glb_90minDIA_Slot2-30_1_30888.d,20241121,Q2,C1,,DIA,glb,MBPA276,glb_b12,M30,Tert,6W,PFC
+N20241129xiaoqi_MBPA344_b15_glb_90minDIA_Slot2-26_1_31025.d,20241129,Q2,C1,,DIA,glb,MBPA344,glb_b15,M31,Tert,6W,PFC
+N20241129xiaoqi_MBPA362_b16_glb_90minDIA_Slot2-47_1_31085.d,20241129,Q2,C1,,DIA,glb,MBPA362,glb_b16,M32,Tert,6W,PFC
+N20241128xiaoqi_MBPA335_b14_glb_90minDIA_Slot1-32_1_31009.d,20241128,Q2,C1,,DIA,glb,MBPA335,glb_b14,M33,W,6W,PFC
+N20241125xiaoqi_MBPA303_b13_glb_90minDIA_Slot2-33_1_30969.d,20241125,Q2,C1,,DIA,glb,MBPA303,glb_b13,M35,W,6W,PFC
+N20241129xiaoqi_MBPA338_b15_glb_90minDIA_Slot2-20_1_31017.d,20241129,Q2,C1,,DIA,glb,MBPA338,glb_b15,M36,W,6W,PFC
+N20241024xiaoqi_MBPA155_b7_glb_90minDIA_Slot2-29_1_30514.d,20241024,Q1,C1,,DIA,glb,MBPA155,glb_b7,M4,W,12M,PFC
+N20241021xiaoqi_MBPA113_b5_glb_90minDIA_Slot2-35_1_30456.d,20241021,Q1,C1,,DIA,glb,MBPA113,glb_b5,M5,W,12M,PFC
+N20241123xiaoqi_MBPA208_b9_glb_90minDIA_Slot1-25_1_30933.d,20241123,Q2,C1,,DIA,glb,MBPA208,glb_b9,M6,W,12M,PFC
+N20241024xiaoqi_MBPA166_b7_glb_90minDIA_Slot2-40_1_30528.d,20241024,Q1,C1,,DIA,glb,MBPA166,glb_b7,M7,W,6M,PFC
+N20241005xiaoqi_MBPA020_b1_glb_90minDIA_Slot1-29_1_30214.d,20241005,Q1,C1,,DIA,glb,MBPA020,glb_b1,M8,W,6M,PFC
+N20241011xiaoqi_MBPA051_b3_glb_90minDIA_Slot1-12_1_30268.d,20241011,Q1,C1,,DIA,glb,MBPA051,glb_b3,M9,W,6M,PFC
+N20241015xiaoqi_MBPA037_b2_pho_90minDIA_Slot1-22_1_30349.d,20241015,Q1,C1,,DIA,pho,MBPA037,pho_b2,M1,W,18M,PFC
+N20241015xiaoqi_MBPA047_b2_pho_90minDIA_Slot1-32_1_30361.d,20241015,Q1,C1,,DIA,pho,MBPA047,pho_b2,M11,W,3M,PFC
+N20241017xiaoqi_MBPA055_b3_pho_90minDIA_Slot2-25_1_30372.d,20241017,Q1,C1,,DIA,pho,MBPA055,pho_b3,M17,Tert,6M,PFC
+N20241101xiaoqi_MBPA141_b6_pho_90minDIA_Slot1-30_1_30630.d,20241101,Q1,C1,,DIA,pho,MBPA141,pho_b6,M18,W,3M,PFC
+N20241104xiaoqi_MBPA167_b7_pho_90minDIA_Slot2-41_1_30670.d,20241104,Q1,C1,,DIA,pho,MBPA167,pho_b7,M19,W,3M,PFC
+N20241208xiaoqi_MBPA240_b10_pho_90minDIA_Slot1-33_1_31170.d,20241208,Q2,C2,,DIA,pho,MBPA240,pho_b10,M2,W,18M,PFC
+N20241017xiaoqi_MBPA070_b3_pho_90minDIA_Slot2-40_1_30391.d,20241017,Q1,C1,,DIA,pho,MBPA070,pho_b3,M20,Tert,6M,PFC
+N20241013xiaoqi_MBPA013_b1_pho_90minDIA_Slot2-31_1_30315.d,20241013,Q1,C1,,DIA,pho,MBPA013,pho_b1,M21,Tert,6M,PFC
+N20241030xiaoqi_MBPA118_b5_pho_90minDIA_Slot2-40_1_30597.d,20241030,Q1,C1,,DIA,pho,MBPA118,pho_b5,M24,Tert,3M,PFC
+N20241209xiaoqi_MBPA263_b11_pho_90minDIA_Slot2-41_1_31205.d,20241209,Q2,C2,,DIA,pho,MBPA263,pho_b11,M25,Tert,3M,PFC
+N20241013xiaoqi_MBPA008_b1_pho_90minDIA_Slot2-26_1_30309.d,20241013,Q1,C1,,DIA,pho,MBPA008,pho_b1,M26,Tert,3M,PFC
+N20241209xiaoqi_MBPA258_b11_pho_90minDIA_Slot2-36_1_31199.d,20241209,Q2,C2,,DIA,pho,MBPA258,pho_b11,M3,W,18M,PFC
+N20241215xiaoqi_MBPA276_b12_pho_90minDIA_Slot1-21_1_31227.d,20241215,Q2,C2,,DIA,pho,MBPA276,pho_b12,M30,Tert,6W,PFC
+N20241222xiaoqi_MBPA344_b15_pho_90minDIA_Slot2-26_1_31322.d,20241222,Q2,C2,,DIA,pho,MBPA344,pho_b15,M31,Tert,6W,PFC
+N20241222xiaoqi_MBPA362_b15_pho_90minDIA_Slot2-44_1_31349.d,20241222,Q2,C2,,DIA,pho,MBPA362,pho_b15,M32,Tert,6W,PFC
+N20241219xiaoqi_MBPA335_b14_pho_90minDIA_Slot1-32_1_31309.d,20241219,Q2,C2,,DIA,pho,MBPA335,pho_b14,M33,W,6W,PFC
+N20241217xiaoqi_MBPA303_b13_pho_90minDIA_Slot2-33_1_31264.d,20241217,Q2,C2,,DIA,pho,MBPA303,pho_b13,M35,W,6W,PFC
+N20241222xiaoqi_MBPA338_b15_pho_90minDIA_Slot2-20_1_31314.d,20241222,Q2,C2,,DIA,pho,MBPA338,pho_b15,M36,W,6W,PFC
+N20241104xiaoqi_MBPA155_b7_pho_90minDIA_Slot2-29_1_30655.d,20241104,Q1,C1,,DIA,pho,MBPA155,pho_b7,M4,W,12M,PFC
+N20241030xiaoqi_MBPA113_b5_pho_90minDIA_Slot2-35_1_30591.d,20241030,Q1,C1,,DIA,pho,MBPA113,pho_b5,M5,W,12M,PFC
+N20241204xiaoqi_MBPA208_b9_pho_90minDIA_Slot2-34_1_31127.d,20241204,Q2,C2,,DIA,pho,MBPA208,pho_b9,M6,W,12M,PFC
+N20241104xiaoqi_MBPA166_b7_pho_90minDIA_Slot2-40_1_30669.d,20241104,Q1,C1,,DIA,pho,MBPA166,pho_b7,M7,W,6M,PFC
+N20241013xiaoqi_MBPA020_b1_pho_90minDIA_Slot2-38_1_30324.d,20241013,Q1,C1,,DIA,pho,MBPA020,pho_b1,M8,W,6M,PFC
+N20241017xiaoqi_MBPA051_b3_pho_90minDIA_Slot2-21_1_30367.d,20241017,Q1,C1,,DIA,pho,MBPA051,pho_b3,M9,W,6M,PFC
+N20241021xiaoqi_MBPA138_b6_glb_90minDIA_Slot1-27_1_30488.d,20241021,Q1,C1,,DIA,glb,MBPA138,glb_b6,M1,W,18M,Pons
+N20241117xiaoqi_MBPA181_b8_glb_90minDIA_Slot1-22_1_30828.d,20241117,Q2,C1,,DIA,glb,MBPA181,glb_b8,M11,W,3M,Pons
+N20241119xiaoqi_MBPA232_b10_glb_90minDIA_Slot1-25_1_30867.d,20241119,Q2,C1,,DIA,glb,MBPA232,glb_b10,M4,W,12M,Hypothalamus
+N20241117xiaoqi_MBPA182_b8_glb_90minDIA_Slot1-23_1_30829.d,20241117,Q2,C1,,DIA,glb,MBPA182,glb_b8,M17,Tert,6M,Pons
+N20241117xiaoqi_MBPA175_b8_glb_90minDIA_Slot1-16_1_30819.d,20241117,Q2,C1,,DIA,glb,MBPA175,glb_b8,M18,W,3M,Pons
+N20241021xiaoqi_MBPA108_b5_glb_90minDIA_Slot2-30_1_30449.d,20241021,Q1,C1,,DIA,glb,MBPA108,glb_b5,M19,W,3M,Pons
+N20241024xiaoqi_MBPA152_b7_glb_90minDIA_Slot2-26_1_30511.d,20241024,Q1,C1,,DIA,glb,MBPA152,glb_b7,M2,W,18M,Pons
+N20241019xiaoqi_MBPA086_b4_glb_90minDIA_Slot1-23_1_30415.d,20241019,Q1,C1,,DIA,glb,MBPA086,glb_b4,M21,Tert,6M,Pons
+N20241005xiaoqi_MBPA028_glb_b2_90minDIA_Slot2-22_1_30225.d,20241005,Q1,C1,,DIA,glb,MBPA028,glb_b2,M24,Tert,3M,Pons
+N20241005xiaoqi_MBPA028_glb_b2_90minDIA_Slot2-22_1_30260.d,20241005,Q1,C1,,DIA,glb,MBPA028,glb_b2,M24,Tert,3M,Pons
+N20241019xiaoqi_MBPA083_b4_glb_90minDIA_Slot1-20_1_30411.d,20241019,Q1,C1,,DIA,glb,MBPA083,glb_b4,M25,Tert,3M,Pons
+N20241021xiaoqi_MBPA117_b5_glb_90minDIA_Slot2-39_1_30461.d,20241021,Q1,C1,,DIA,glb,MBPA117,glb_b5,M26,Tert,3M,Pons
+N20241123xiaoqi_MBPA214_b9_glb_90minDIA_Slot1-31_1_30940.d,20241123,Q2,C1,,DIA,glb,MBPA214,glb_b9,M3,W,18M,Pons
+N20241125xiaoqi_MBPA289_b13_glb_90minDIA_Slot2-19_1_30948.d,20241125,Q2,C1,,DIA,glb,MBPA289,glb_b13,M30,Tert,6W,Pons
+N20241129xiaoqi_MBPA361_b16_glb_90minDIA_Slot2-46_1_31048.d,20241129,Q2,C1,,DIA,glb,MBPA361,glb_b16,M31,Tert,6W,Pons
+N20241125xiaoqi_MBPA307_b13_glb_90minDIA_Slot2-37_1_30973.d,20241125,Q2,C1,,DIA,glb,MBPA307,glb_b13,M32,Tert,6W,Pons
+N20241125xiaoqi_MBPA302_b13_glb_90minDIA_Slot2-32_1_30964.d,20241125,Q2,C1,,DIA,glb,MBPA302,glb_b13,M33,W,6W,Pons
+N20241125xiaoqi_MBPA306_b13_glb_90minDIA_Slot2-36_1_30972.d,20241125,Q2,C1,,DIA,glb,MBPA306,glb_b13,M35,W,6W,Pons
+N20241121xiaoqi_MBPA277_b12_glb_90minDIA_Slot2-31_1_30889.d,20241121,Q2,C1,,DIA,glb,MBPA277,glb_b12,M36,W,6W,Pons
+N20241005xiaoqi_MBPA022_b1_glb_90minDIA_Slot1-31_1_30216.d,20241005,Q1,C1,,DIA,glb,MBPA022,glb_b1,M4,W,12M,Pons
+N20241112xiaoqi_MBPA249_b11_glb_90minDIA_Slot2-27_1_30788.d,20241112,Q1,C1,,DIA,glb,MBPA249,glb_b11,M5,W,12M,Pons
+N20241021xiaoqi_MBPA099_b5_glb_90minDIA_Slot2-21_1_30434.d,20241021,Q1,C1,,DIA,glb,MBPA099,glb_b5,M7,W,6M,Pons
+N20241019xiaoqi_MBPA087_b4_glb_90minDIA_Slot1-24_1_30416.d,20241019,Q1,C1,,DIA,glb,MBPA087,glb_b4,M8,W,6M,Pons
+N20241005xiaoqi_MBPA041_glb_b2_90minDIA_Slot2-35_1_30246.d,20241005,Q1,C1,,DIA,glb,MBPA041,glb_b2,M9,W,6M,Pons
+N20241101xiaoqi_MBPA138_b6_pho_90minDIA_Slot1-27_1_30626.d,20241101,Q1,C1,,DIA,pho,MBPA138,pho_b6,M1,W,18M,Pons
+N20241202xiaoqi_MBPA181_b8_pho_90minDIA_Slot1-22_1_31066.d,20241202,Q2,C1,,DIA,pho,MBPA181,pho_b8,M11,W,3M,Pons
+N20241202xiaoqi_MBPA182_b8_pho_90minDIA_Slot1-23_1_31067.d,20241202,Q2,C1,,DIA,pho,MBPA182,pho_b8,M17,Tert,6M,Pons
+N20241202xiaoqi_MBPA175_b8_pho_90minDIA_Slot1-16_1_31058.d,20241202,Q2,C1,,DIA,pho,MBPA175,pho_b8,M18,W,3M,Pons
+N20241030xiaoqi_MBPA108_b5_pho_90minDIA_Slot2-30_1_30585.d,20241030,Q1,C1,,DIA,pho,MBPA108,pho_b5,M19,W,3M,Pons
+N20241104xiaoqi_MBPA152_b7_pho_90minDIA_Slot2-26_1_30652.d,20241104,Q1,C1,,DIA,pho,MBPA152,pho_b7,M2,W,18M,Pons
+N20241208xiaoqi_MBPA227_b10_pho_90minDIA_Slot1-20_1_31151.d,20241208,Q2,C2,,DIA,pho,MBPA227,pho_b10,M20,Tert,6M,Pons
+N20241027xiaoqi_MBPA086_b4_pho_90minDIA_Slot1-23_1_30555.d,20241027,Q1,C1,,DIA,pho,MBPA086,pho_b4,M21,Tert,6M,Pons
+N20241015xiaoqi_MBPA028_b2_pho_90minDIA_Slot1-13_1_30338.d,20241015,Q1,C1,,DIA,pho,MBPA028,pho_b2,M24,Tert,3M,Pons
+N20241027xiaoqi_MBPA083_b4_pho_90minDIA_Slot1-20_1_30551.d,20241027,Q1,C1,,DIA,pho,MBPA083,pho_b4,M25,Tert,3M,Pons
+N20241030xiaoqi_MBPA117_b5_pho_90minDIA_Slot2-39_1_30596.d,20241030,Q1,C1,,DIA,pho,MBPA117,pho_b5,M26,Tert,3M,Pons
+N20241204xiaoqi_MBPA214_b9_pho_90minDIA_Slot2-40_1_31134.d,20241204,Q2,C2,,DIA,pho,MBPA214,pho_b9,M3,W,18M,Pons
+N20241217xiaoqi_MBPA289_b13_pho_90minDIA_Slot2-19_1_31247.d,20241217,Q2,C2,,DIA,pho,MBPA289,pho_b13,M30,Tert,6W,Pons
+N20241222xiaoqi_MBPA361_b15_pho_90minDIA_Slot2-43_1_31348.d,20241222,Q2,C2,,DIA,pho,MBPA361,pho_b15,M31,Tert,6W,Pons
+N20241217xiaoqi_MBPA307_b13_pho_90minDIA_Slot2-37_1_31269.d,20241217,Q2,C2,,DIA,pho,MBPA307,pho_b13,M32,Tert,6W,Pons
+N20241217xiaoqi_MBPA302_b13_pho_90minDIA_Slot2-32_1_31263.d,20241217,Q2,C2,,DIA,pho,MBPA302,pho_b13,M33,W,6W,Pons
+N20241217xiaoqi_MBPA306_b13_pho_90minDIA_Slot2-36_1_31268.d,20241217,Q2,C2,,DIA,pho,MBPA306,pho_b13,M35,W,6W,Pons
+N20241215xiaoqi_MBPA277_b12_pho_90minDIA_Slot1-22_1_31228.d,20241215,Q2,C2,,DIA,pho,MBPA277,pho_b12,M36,W,6W,Pons
+N20241013xiaoqi_MBPA022_b1_pho_90minDIA_Slot2-40_1_30326.d,20241013,Q1,C1,,DIA,pho,MBPA022,pho_b1,M4,W,12M,Pons
+N20241209xiaoqi_MBPA249_b11_pho_90minDIA_Slot2-27_1_31188.d,20241209,Q2,C2,,DIA,pho,MBPA249,pho_b11,M5,W,12M,Pons
+N20241208xiaoqi_MBPA229_b10_pho_90minDIA_Slot1-22_1_31154.d,20241208,Q2,C2,,DIA,pho,MBPA229,pho_b10,M6,W,12M,Pons
+N20241030xiaoqi_MBPA099_b5_pho_90minDIA_Slot2-21_1_30572.d,20241030,Q1,C1,,DIA,pho,MBPA099,pho_b5,M7,W,6M,Pons
+N20241027xiaoqi_MBPA087_b4_pho_90minDIA_Slot1-24_1_30556.d,20241027,Q1,C1,,DIA,pho,MBPA087,pho_b4,M8,W,6M,Pons
+N20241015xiaoqi_MBPA041_b2_pho_90minDIA_Slot1-26_1_30354.d,20241015,Q1,C1,,DIA,pho,MBPA041,pho_b2,M9,W,6M,Pons
+N20241024xiaoqi_MBPA148_b7_glb_90minDIA_Slot2-22_1_30506.d,20241024,Q1,C1,,DIA,glb,MBPA148,glb_b7,M1,W,18M,Thalamus
+N20241005xiaoqi_MBPA010_b1_glb_90minDIA_Slot1-19_1_30201.d,20241005,Q1,C1,,DIA,glb,MBPA010,glb_b1,M11,W,3M,Thalamus
+N20241123xiaoqi_MBPA233_b10_glb_90minDIA_Slot1-38_1_30905.d,20241123,Q2,C1,,DIA,glb,MBPA238,glb_b10,M25,Tert,3M,Motor cortex
+N20241119xiaoqi_MBPA234_b10_glb_90minDIA_Slot1-27_1_30869.d,20241119,Q2,C1,,DIA,glb,MBPA234,glb_b10,M21,Tert,6M,Visual cortex
+N20241112xiaoqi_MBPA261_b11_glb_90minDIA_Slot2-39_1_30803.d,20241112,Q1,C1,,DIA,glb,MBPA261,glb_b11,M17,Tert,6M,Thalamus
+N20241123xiaoqi_MBPA193_b9_glb_90minDIA_Slot1-10_1_30910.d,20241123,Q2,C1,,DIA,glb,MBPA193,glb_b9,M18,W,3M,Thalamus
+N20241011xiaoqi_MBPA053_b3_glb_90minDIA_Slot1-14_1_30271.d,20241011,Q1,C1,,DIA,glb,MBPA053,glb_b3,M19,W,3M,Thalamus
+N20241019xiaoqi_MBPA088_b4_glb_90minDIA_Slot1-25_1_30419.d,20241019,Q1,C1,,DIA,glb,MBPA088,glb_b4,M2,W,18M,Thalamus
+N20241005xiaoqi_MBPA039_glb_b2_90minDIA_Slot2-33_1_30243.d,20241005,Q1,C1,,DIA,glb,MBPA039,glb_b2,M20,Tert,6M,Thalamus
+N20241123xiaoqi_MBPA234_b10_glb_90minDIA_Slot1-39_1_30906.d,20241123,Q2,C1,,DIA,glb,MBPA239,glb_b10,M5,W,12M,Olfactory bulb
+N20241119xiaoqi_MBPA235_b10_glb_90minDIA_Slot1-28_1_30870.d,20241119,Q2,C1,,DIA,glb,MBPA235,glb_b10,M9,W,6M,medulla
+N20241123xiaoqi_MBPA205_b9_glb_90minDIA_Slot1-22_1_30929.d,20241123,Q2,C1,,DIA,glb,MBPA205,glb_b9,M25,Tert,3M,Thalamus
+N20241011xiaoqi_MBPA069_b3_glb_90minDIA_Slot1-30_1_30291.d,20241011,Q1,C1,,DIA,glb,MBPA069,glb_b3,M26,Tert,3M,Thalamus
+N20241021xiaoqi_MBPA109_b5_glb_90minDIA_Slot2-31_1_30451.d,20241021,Q1,C1,,DIA,glb,MBPA109,glb_b5,M3,W,18M,Thalamus
+N20241128xiaoqi_MBPA330_b14_glb_90minDIA_Slot1-27_1_31003.d,20241128,Q2,C1,,DIA,glb,MBPA330,glb_b14,M30,Tert,6W,Thalamus
+N20241121xiaoqi_MBPA273_b12_glb_90minDIA_Slot2-27_1_30884.d,20241121,Q2,C1,,DIA,glb,MBPA273,glb_b12,M31,Tert,6W,Thalamus
+N20241121xiaoqi_MBPA285_b12_glb_90minDIA_Slot2-39_1_30899.d,20241121,Q2,C1,,DIA,glb,MBPA285,glb_b12,M32,Tert,6W,Thalamus
+N20241129xiaoqi_MBPA342_b15_glb_90minDIA_Slot2-24_1_31022.d,20241129,Q2,C1,,DIA,glb,MBPA342,glb_b15,M33,W,6W,Thalamus
+N20241129xiaoqi_MBPA357_b15_glb_90minDIA_Slot2-39_1_31041.d,20241129,Q2,C1,,DIA,glb,MBPA357,glb_b15,M35,W,6W,Thalamus
+N20241121xiaoqi_MBPA267_b12_glb_90minDIA_Slot2-21_1_30876.d,20241121,Q2,C1,,DIA,glb,MBPA267,glb_b12,M36,W,6W,Thalamus
+N20241021xiaoqi_MBPA130_b6_glb_90minDIA_Slot1-19_1_30478.d,20241021,Q1,C1,,DIA,glb,MBPA130,glb_b6,M4,W,12M,Thalamus
+N20241123xiaoqi_MBPA206_b9_glb_90minDIA_Slot1-23_1_30930.d,20241123,Q2,C1,,DIA,glb,MBPA206,glb_b9,M5,W,12M,Thalamus
+N20241112xiaoqi_MBPA256_b11_glb_90minDIA_Slot2-34_1_30797.d,20241112,Q1,C1,,DIA,glb,MBPA256,glb_b11,M6,W,12M,Thalamus
+N20241019xiaoqi_MBPA076_b4_glb_90minDIA_Slot1-13_1_30403.d,20241019,Q1,C1,,DIA,glb,MBPA076,glb_b4,M7,W,6M,Thalamus
+N20241123xiaoqi_MBPA201_b9_glb_90minDIA_Slot1-18_1_30924.d,20241123,Q2,C1,,DIA,glb,MBPA201,glb_b9,M8,W,6M,Thalamus
+N20241011xiaoqi_MBPA056_b3_glb_90minDIA_Slot1-17_1_30275.d,20241011,Q1,C1,,DIA,glb,MBPA056,glb_b3,M9,W,6M,Thalamus
+N20241104xiaoqi_MBPA148_b7_pho_90minDIA_Slot2-22_1_30647.d,20241104,Q1,C1,,DIA,pho,MBPA148,pho_b7,M1,W,18M,Thalamus
+N20241013xiaoqi_MBPA010_b1_pho_90minDIA_Slot2-28_1_30311.d,20241013,Q1,C1,,DIA,pho,MBPA010,pho_b1,M11,W,3M,Thalamus
+N20241209xiaoqi_MBPA261_b11_pho_90minDIA_Slot2-39_1_31203.d,20241209,Q2,C2,,DIA,pho,MBPA261,pho_b11,M17,Tert,6M,Thalamus
+N20241204xiaoqi_MBPA193_b9_pho_90minDIA_Slot2-19_1_31108.d,20241204,Q2,C2,,DIA,pho,MBPA193,pho_b9,M18,W,3M,Thalamus
+N20241017xiaoqi_MBPA053_b3_pho_90minDIA_Slot2-23_1_30370.d,20241017,Q1,C1,,DIA,pho,MBPA053,pho_b3,M19,W,3M,Thalamus
+N20241027xiaoqi_MBPA088_b4_pho_90minDIA_Slot1-25_1_30558.d,20241027,Q1,C1,,DIA,pho,MBPA088,pho_b4,M2,W,18M,Thalamus
+N20241015xiaoqi_MBPA039_b2_pho_90minDIA_Slot1-24_1_30351.d,20241015,Q1,C1,,DIA,pho,MBPA039,pho_b2,M20,Tert,6M,Thalamus
+N20241208xiaoqi_MBPA230_b10_pho_90minDIA_Slot1-23_1_31155.d,20241208,Q2,C2,,DIA,pho,MBPA230,pho_b10,M21,Tert,6M,Thalamus
+N20241208xiaoqi_MBPA221_b10_pho_90minDIA_Slot1-14_1_31144.d,20241208,Q2,C2,,DIA,pho,MBPA221,pho_b10,M24,Tert,3M,Thalamus
+N20241204xiaoqi_MBPA205_b9_pho_90minDIA_Slot2-31_1_31123.d,20241204,Q2,C2,,DIA,pho,MBPA205,pho_b9,M25,Tert,3M,Thalamus
+N20241017xiaoqi_MBPA069_b3_pho_90minDIA_Slot2-39_1_30390.d,20241017,Q1,C1,,DIA,pho,MBPA069,pho_b3,M26,Tert,3M,Thalamus
+N20241030xiaoqi_MBPA109_b5_pho_90minDIA_Slot2-31_1_30586.d,20241030,Q1,C1,,DIA,pho,MBPA109,pho_b5,M3,W,18M,Thalamus
+N20241219xiaoqi_MBPA330_b14_pho_90minDIA_Slot1-27_1_31303.d,20241219,Q2,C2,,DIA,pho,MBPA330,pho_b14,M30,Tert,6W,Thalamus
+N20241215xiaoqi_MBPA273_b12_pho_90minDIA_Slot1-18_1_31223.d,20241215,Q2,C2,,DIA,pho,MBPA273,pho_b12,M31,Tert,6W,Thalamus
+N20241215xiaoqi_MBPA285_b12_pho_90minDIA_Slot1-30_1_31238.d,20241215,Q2,C2,,DIA,pho,MBPA285,pho_b12,M32,Tert,6W,Thalamus
+N20241222xiaoqi_MBPA342_b15_pho_90minDIA_Slot2-24_1_31319.d,20241222,Q2,C2,,DIA,pho,MBPA342,pho_b15,M33,W,6W,Thalamus
+N20241222xiaoqi_MBPA357_b15_pho_90minDIA_Slot2-39_1_31343.d,20241222,Q2,C2,,DIA,pho,MBPA357,pho_b15,M35,W,6W,Thalamus
+N20241215xiaoqi_MBPA267_b12_pho_90minDIA_Slot1-12_1_31215.d,20241215,Q2,C2,,DIA,pho,MBPA267,pho_b12,M36,W,6W,Thalamus
+N20241101xiaoqi_MBPA130_b6_pho_90minDIA_Slot1-19_1_30616.d,20241101,Q1,C1,,DIA,pho,MBPA130,pho_b6,M4,W,12M,Thalamus
+N20241204xiaoqi_MBPA206_b9_pho_90minDIA_Slot2-32_1_31124.d,20241204,Q2,C2,,DIA,pho,MBPA206,pho_b9,M5,W,12M,Thalamus
+N20241209xiaoqi_MBPA256_b11_pho_90minDIA_Slot2-34_1_31197.d,20241209,Q2,C2,,DIA,pho,MBPA256,pho_b11,M6,W,12M,Thalamus
+N20241027xiaoqi_MBPA076_b4_pho_90minDIA_Slot1-13_1_30543.d,20241027,Q1,C1,,DIA,pho,MBPA076,pho_b4,M7,W,6M,Thalamus
+N20241204xiaoqi_MBPA201_b9_pho_90minDIA_Slot2-27_1_31118.d,20241204,Q2,C2,,DIA,pho,MBPA201,pho_b9,M8,W,6M,Thalamus
+N20241017xiaoqi_MBPA056_b3_pho_90minDIA_Slot2-26_1_30374.d,20241017,Q1,C1,,DIA,pho,MBPA056,pho_b3,M9,W,6M,Thalamus
+N20241011xiaoqi_MBPA059_b3_glb_90minDIA_Slot1-20_1_30278.d,20241011,Q1,C1,,DIA,glb,MBPA059,glb_b3,M1,W,18M,Visual cortex
+N20241123xiaoqi_MBPA202_b9_glb_90minDIA_Slot1-19_1_30925.d,20241123,Q2,C1,,DIA,glb,MBPA202,glb_b9,M11,W,3M,Visual cortex
+N20241021xiaoqi_MBPA116_b5_glb_90minDIA_Slot2-38_1_30460.d,20241021,Q1,C1,,DIA,glb,MBPA116,glb_b5,M17,Tert,6M,Visual cortex
+N20241019xiaoqi_MBPA085_b4_glb_90minDIA_Slot1-22_1_30414.d,20241019,Q1,C1,,DIA,glb,MBPA085,glb_b4,M18,W,3M,Visual cortex
+N20241005xiaoqi_MBPA040_glb_b2_90minDIA_Slot2-34_1_30245.d,20241005,Q1,C1,,DIA,glb,MBPA040,glb_b2,M19,W,3M,Visual cortex
+N20241117xiaoqi_MBPA186_b8_glb_90minDIA_Slot1-27_1_30834.d,20241117,Q2,C1,,DIA,glb,MBPA186,glb_b8,M2,W,18M,Visual cortex
+N20241024xiaoqi_MBPA147_b7_glb_90minDIA_Slot2-21_1_30504.d,20241024,Q1,C1,,DIA,glb,MBPA147,glb_b7,M20,Tert,6M,Visual cortex
+N20241123xiaoqi_MBPA235_b10_glb_90minDIA_Slot1-40_1_30907.d,20241123,Q2,C1,,DIA,glb,MBPA240,glb_b10,M2,W,18M,PFC
+N20241119xiaoqi_MBPA_pool_b10_glb_90minDIA_Slot1-8_1_30846.d,20241119,Q2,C1,,DIA,glb,pool,glb_b10,-,-,-,-
+N20241005xiaoqi_MBPA036_glb_b2_90minDIA_Slot2-30_1_30240.d,20241005,Q1,C1,,DIA,glb,MBPA036,glb_b2,M24,Tert,3M,Visual cortex
+N20241021xiaoqi_MBPA134_b6_glb_90minDIA_Slot1-23_1_30483.d,20241021,Q1,C1,,DIA,glb,MBPA134,glb_b6,M25,Tert,3M,Visual cortex
+N20241024xiaoqi_MBPA150_b7_glb_90minDIA_Slot2-24_1_30508.d,20241024,Q1,C1,,DIA,glb,MBPA150,glb_b7,M26,Tert,3M,Visual cortex
+N20241011xiaoqi_MBPA067_b3_glb_90minDIA_Slot1-28_1_30288.d,20241011,Q1,C1,,DIA,glb,MBPA067,glb_b3,M3,W,18M,Visual cortex
+N20241129xiaoqi_MBPA354_b15_glb_90minDIA_Slot2-36_1_31037.d,20241129,Q2,C1,,DIA,glb,MBPA354,glb_b15,M30,Tert,6W,Visual cortex
+N20241129xiaoqi_MBPA359_b15_glb_90minDIA_Slot2-41_1_31043.d,20241129,Q2,C1,,DIA,glb,MBPA359,glb_b15,M31,Tert,6W,Visual cortex
+N20241125xiaoqi_MBPA312_b13_glb_90minDIA_Slot2-42_1_30979.d,20241125,Q2,C1,,DIA,glb,MBPA312,glb_b13,M32,Tert,6W,Visual cortex
+N20241128xiaoqi_MBPA328_b14_glb_90minDIA_Slot1-25_1_31001.d,20241128,Q2,C1,,DIA,glb,MBPA328,glb_b14,M33,W,6W,Visual cortex
+N20241125xiaoqi_MBPA292_b13_glb_90minDIA_Slot2-22_1_30952.d,20241125,Q2,C1,,DIA,glb,MBPA292,glb_b13,M35,W,6W,Visual cortex
+N20241128xiaoqi_MBPA315_b14_glb_90minDIA_Slot1-12_1_30984.d,20241128,Q2,C1,,DIA,glb,MBPA315,glb_b14,M36,W,6W,Visual cortex
+N20241019xiaoqi_MBPA092_b4_glb_90minDIA_Slot1-29_1_30424.d,20241019,Q1,C1,,DIA,glb,MBPA092,glb_b4,M4,W,12M,Visual cortex
+N20241024xiaoqi_MBPA145_b7_glb_90minDIA_Slot2-19_1_30502.d,20241024,Q1,C1,,DIA,glb,MBPA145,glb_b7,M5,W,12M,Visual cortex
+N20241011xiaoqi_MBPA064_b3_glb_90minDIA_Slot1-25_1_30285.d,20241011,Q1,C1,,DIA,glb,MBPA064,glb_b3,M6,W,12M,Visual cortex
+N20241005xiaoqi_MBPA027_glb_b2_90minDIA_Slot2-21_1_30223.d,20241005,Q1,C1,,DIA,glb,MBPA027,glb_b2,M7,W,6M,Visual cortex
+N20241005xiaoqi_MBPA027_glb_b2_90minDIA_Slot2-21_1_30258.d,20241005,Q1,C1,,DIA,glb,MBPA027,glb_b2,M7,W,6M,Visual cortex
+N20241024xiaoqi_MBPA161_b7_glb_90minDIA_Slot2-35_1_30522.d,20241024,Q1,C1,,DIA,glb,MBPA161,glb_b7,M8,W,6M,Visual cortex
+N20241021xiaoqi_MBPA112_b5_glb_90minDIA_Slot2-34_1_30455.d,20241021,Q1,C1,,DIA,glb,MBPA112,glb_b5,M9,W,6M,Visual cortex
+N20241017xiaoqi_MBPA059_b3_pho_90minDIA_Slot2-29_1_30377.d,20241017,Q1,C1,,DIA,pho,MBPA059,pho_b3,M1,W,18M,Visual cortex
+N20241204xiaoqi_MBPA202_b9_pho_90minDIA_Slot2-28_1_31119.d,20241204,Q2,C2,,DIA,pho,MBPA202,pho_b9,M11,W,3M,Visual cortex
+N20241030xiaoqi_MBPA116_b5_pho_90minDIA_Slot2-38_1_30595.d,20241030,Q1,C1,,DIA,pho,MBPA116,pho_b5,M17,Tert,6M,Visual cortex
+N20241027xiaoqi_MBPA085_b4_pho_90minDIA_Slot1-22_1_30554.d,20241027,Q1,C1,,DIA,pho,MBPA085,pho_b4,M18,W,3M,Visual cortex
+N20241015xiaoqi_MBPA040_b2_pho_90minDIA_Slot1-25_1_30353.d,20241015,Q1,C1,,DIA,pho,MBPA040,pho_b2,M19,W,3M,Visual cortex
+N20241202xiaoqi_MBPA186_b8_pho_90minDIA_Slot1-27_1_31076.d,20241202,Q2,C1,,DIA,pho,MBPA186,pho_b8,M2,W,18M,Visual cortex
+N20241104xiaoqi_MBPA147_b7_pho_90minDIA_Slot2-21_1_30645.d,20241104,Q1,C1,,DIA,pho,MBPA147,pho_b7,M20,Tert,6M,Visual cortex
+N20241208xiaoqi_MBPA234_b10_pho_90minDIA_Slot1-27_1_31160.d,20241208,Q2,C2,,DIA,pho,MBPA234,pho_b10,M21,Tert,6M,Visual cortex
+N20241015xiaoqi_MBPA036_b2_pho_90minDIA_Slot1-21_1_30348.d,20241015,Q1,C1,,DIA,pho,MBPA036,pho_b2,M24,Tert,3M,Visual cortex
+N20241101xiaoqi_MBPA134_b6_pho_90minDIA_Slot1-23_1_30621.d,20241101,Q1,C1,,DIA,pho,MBPA134,pho_b6,M25,Tert,3M,Visual cortex
+N20241104xiaoqi_MBPA150_b7_pho_90minDIA_Slot2-24_1_30649.d,20241104,Q1,C1,,DIA,pho,MBPA150,pho_b7,M26,Tert,3M,Visual cortex
+N20241017xiaoqi_MBPA067_b3_pho_90minDIA_Slot2-37_1_30387.d,20241017,Q1,C1,,DIA,pho,MBPA067,pho_b3,M3,W,18M,Visual cortex
+N20241222xiaoqi_MBPA354_b15_pho_90minDIA_Slot2-36_1_31339.d,20241222,Q2,C2,,DIA,pho,MBPA354,pho_b15,M30,Tert,6W,Visual cortex
+N20241222xiaoqi_MBPA359_b15_pho_90minDIA_Slot2-41_1_31345.d,20241222,Q2,C2,,DIA,pho,MBPA359,pho_b15,M31,Tert,6W,Visual cortex
+N20241217xiaoqi_MBPA312_b13_pho_90minDIA_Slot2-42_1_31275.d,20241217,Q2,C2,,DIA,pho,MBPA312,pho_b13,M32,Tert,6W,Visual cortex
+N20241219xiaoqi_MBPA328_b14_pho_90minDIA_Slot1-25_1_31301.d,20241219,Q2,C2,,DIA,pho,MBPA328,pho_b14,M33,W,6W,Visual cortex
+N20241217xiaoqi_MBPA292_b13_pho_90minDIA_Slot2-22_1_31251.d,20241217,Q2,C2,,DIA,pho,MBPA292,pho_b13,M35,W,6W,Visual cortex
+N20241219xiaoqi_MBPA315_b14_pho_90minDIA_Slot1-12_1_31280.d,20241219,Q2,C2,,DIA,pho,MBPA315,pho_b14,M36,W,6W,Visual cortex
+N20241027xiaoqi_MBPA092_b4_pho_90minDIA_Slot1-29_1_30563.d,20241027,Q1,C1,,DIA,pho,MBPA092,pho_b4,M4,W,12M,Visual cortex
+N20241104xiaoqi_MBPA145_b7_pho_90minDIA_Slot2-19_1_30643.d,20241104,Q1,C1,,DIA,pho,MBPA145,pho_b7,M5,W,12M,Visual cortex
+N20241017xiaoqi_MBPA064_b3_pho_90minDIA_Slot2-34_1_30384.d,20241017,Q1,C1,,DIA,pho,MBPA064,pho_b3,M6,W,12M,Visual cortex
+N20241015xiaoqi_MBPA027_b2_pho_90minDIA_Slot1-12_1_30336.d,20241015,Q1,C1,,DIA,pho,MBPA027,pho_b2,M7,W,6M,Visual cortex
+N20241104xiaoqi_MBPA161_b7_pho_90minDIA_Slot2-35_1_30663.d,20241104,Q1,C1,,DIA,pho,MBPA161,pho_b7,M8,W,6M,Visual cortex
+N20241030xiaoqi_MBPA112_b5_pho_90minDIA_Slot2-34_1_30590.d,20241030,Q1,C1,,DIA,pho,MBPA112,pho_b5,M9,W,6M,Visual cortex

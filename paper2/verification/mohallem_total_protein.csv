@@ -1,0 +1,14 @@
+gene,present_in_stable3,adult_avg,mid_avg,old_avg,log_old_adult_fc,anova_p,anova_q,welch_p_old_vs_adult,n_adult_quantified,n_old_quantified
+Rps6,True,27.21532478,27.18141429,27.09832954,-0.11699524,0.382556507,0.552530355,0.2268,5,5
+Mtor,True,24.22281799,24.23945491,24.25219154,0.02937355,0.916589002,0.949057456,0.3667,5,5
+Akt1,False,,,,,,,,0,0
+Akt1s1,True,24.0584034,24.38808632,24.93731422,0.878910822,0.535344917,0.693072095,0.3188,5,5
+Rptor,False,,,,,,,,0,0
+Rps6kb1,False,,,,,,,,0,0
+Eif4ebp1,False,,,,,,,,0,0
+Eif4ebp2,True,24.96754532,25.11915461,24.94406776,-0.023477558,0.370617877,0.539499509,0.8222,5,5
+Tsc2,False,,,,,,,,0,0
+Ulk1,False,,,,,,,,0,0
+Deptor,False,,,,,,,,0,0
+Prkaa1,False,,,,,,,,0,0
+Prkaa2,False,,,,,,,,0,0
