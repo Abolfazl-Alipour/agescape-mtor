@@ -26,6 +26,7 @@ docx = "\n".join(p.text for p in Document(DOCX).paragraphs)
 # checks did not catch it because the title has no numbers) ---
 title = next(l[2:].strip() for l in md.splitlines() if l.startswith("# "))
 print("title:", title)
+print("title words:", len(title.split()), "(cap 25)")
 def norm(s):
     return re.sub(r"\s+", " ", s)
 for name, other in [("tex", tex), ("pdf", pdf), ("docx", docx)]:
